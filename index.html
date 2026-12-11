@@ -1,0 +1,1909 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>刘佳华 · 内容运营作品集</title>
+<meta name="description" content="刘佳华，5 年内容运营经验，覆盖 B 端产品营销、企业品牌内宣、C 端新媒体三类场景，涵盖海报长图、HTML 邮件、视频与多语言本地化。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233B82F6%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231D4ED8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20font-size%3D%2238%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2C%27PingFang%20SC%27%2C%27Microsoft%20YaHei%27%2Csans-serif%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3E%E5%88%98%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="author" content="刘佳华">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="刘佳华 · 内容运营作品集">
+<meta property="og:description" content="5 年内容运营经验，覆盖 B 端产品营销、企业品牌内宣、C 端新媒体三类场景，涵盖海报长图、HTML 邮件、视频与多语言本地化。">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+/* ============================================================
+   MonoCV 风格作品集 · 第四版
+   1200 画布 / 190 名片卡 / 500 右栏 / 200×303 作品卡
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f6f6f6; --card:#fefefe; --gray:#f4f5f8; --gray2:#eceef3;
+  --ink:#0e0e0f; --ink2:rgba(0,0,0,.72); --ink3:rgba(0,0,0,.5);
+  --line:rgba(0,0,0,.12); --blue:#2563EB; --blue-soft:rgba(37,99,235,.1);
+  --shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px -4px rgba(0,0,0,.08);
+  --shadow-lg:0 12px 32px -10px rgba(0,0,0,.18);
+  --radius:16px;
+}
+[data-theme="dark"]{
+  --bg:#0e0e0f; --card:#18181a; --gray:#222226; --gray2:#2a2a2f;
+  --ink:#f5f5f7; --ink2:rgba(255,255,255,.72); --ink3:rgba(255,255,255,.5);
+  --line:rgba(255,255,255,.12); --blue:#5b8def; --blue-soft:rgba(91,141,239,.16);
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px -6px rgba(0,0,0,.55);
+  --shadow-lg:0 16px 40px -12px rgba(0,0,0,.7);
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:'Inter','Noto Sans SC',-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+  background:var(--bg); color:var(--ink);
+  font-size:14px; line-height:1.5;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  transition:background .35s ease,color .35s ease;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;color:inherit}
+img{display:block;max-width:100%}
+[hidden]{display:none !important}
+::selection{background:var(--blue);color:#fff}
+
+/* ---------- 尺子（对齐 MonoCV：30px 浅灰底条 + 内侧分隔线 + 三级刻度 + 竖排数字） ---------- */
+.ruler{position:fixed;top:0;bottom:0;width:30px;z-index:40;pointer-events:none;overflow:hidden;background:var(--gray);box-sizing:border-box}
+.ruler-left{left:0;border-right:1px solid var(--line)}
+.ruler-right{right:0;border-left:1px solid var(--line)}
+.ruler-track{position:absolute;top:0;left:0;width:100%;will-change:transform}
+.ruler-right .ruler-track{left:auto;right:0}
+.tick-wrap{position:absolute;top:0;left:0;width:100%;height:0}
+.ruler-right .tick-wrap{left:auto;right:0}
+.tick{position:absolute;top:0;left:0;height:1px;margin-top:-.5px;border-radius:.5px;background:var(--ink3);width:7px;opacity:.55}
+.tick.mid{width:13px;opacity:.78}
+.tick.major{width:19px;opacity:1}
+.ruler-right .tick{left:auto;right:0}
+.rnum{position:absolute;top:4px;font-size:8px;line-height:1;color:var(--ink3);font-variant-numeric:tabular-nums;writing-mode:vertical-rl;white-space:nowrap}
+.ruler-left .rnum{left:11px;transform:rotate(180deg)}
+.ruler-right .rnum{right:11px}
+
+/* ---------- 布局骨架 ---------- */
+.shell{width:1200px;max-width:calc(100% - 48px);margin:0 auto;display:grid;grid-template-columns:480px 720px}
+.profile-col{padding:56px 0 40px 255px;min-width:0}
+.profile-sticky{position:sticky;top:56px;width:190px;display:flex;flex-direction:column;gap:12px}
+.body-col{padding:100px 220px 90px 0;min-width:0}
+.sec{margin-bottom:64px}
+.sec:last-child{margin-bottom:0}
+
+/* ---------- 区块标签 ---------- */
+.sec-label{display:inline-block;font-size:11px;font-weight:500;line-height:13.2px;letter-spacing:.44px;
+  background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:5px 6px 5px 8px;margin-bottom:16px}
+
+/* ---------- 名片卡 ---------- */
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);transition:background .35s ease}
+.profile-card{padding:8px 8px 10px}
+.photo{position:relative;width:150px;height:161px;margin:2px auto 0;border-radius:14px;overflow:hidden;background:var(--gray);
+  border:1px solid rgba(37,99,235,.14);
+  box-shadow:0 14px 30px -12px rgba(37,99,235,.30),0 4px 10px -4px rgba(37,99,235,.12)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 16%}
+[data-theme="dark"] .photo{border-color:rgba(91,141,239,.24);box-shadow:0 16px 34px -12px rgba(91,141,239,.38),0 4px 10px -4px rgba(91,141,239,.18)}
+.photo-tag{position:absolute;left:6px;bottom:6px;font-size:9px;line-height:1;color:#fff;background:rgba(0,0,0,.55);
+  padding:3px 6px;border-radius:6px;letter-spacing:.02em;backdrop-filter:blur(4px)}
+.name{font-size:24px;font-weight:600;line-height:28.8px;letter-spacing:-.96px;margin:12px 2px 0;color:var(--ink)}
+.role{font-size:15px;font-weight:400;line-height:22.5px;color:var(--ink2);margin:6px 2px 0}
+.role .nw{white-space:nowrap}
+.metrics{display:flex;justify-content:center;align-items:flex-start;gap:14px;margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+.metric{position:relative;text-align:center;flex:0 0 auto;min-width:0}
+.metric:not(:first-child)::before{content:"";position:absolute;left:-7px;top:50%;transform:translateY(-50%);width:1px;height:30px;background:var(--line)}
+.metric b{display:block;font-size:17px;font-weight:500;line-height:22px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.metric:nth-child(3) b{font-size:15px}
+.metric span{display:block;font-size:11px;font-weight:400;color:var(--ink3);margin-top:3px;white-space:nowrap}
+.info-rows{margin-top:10px;display:flex;flex-direction:column;gap:8px}
+.info-row{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:400;color:var(--ink);min-width:0}
+.info-row svg{width:16px;height:16px;flex:none;color:var(--ink2)}
+.info-row .lbl{color:var(--ink2);white-space:nowrap}
+.info-row .company{display:inline-flex;align-items:center;gap:5px;min-width:0;white-space:nowrap}
+.logo-mono{width:16px;height:16px;border-radius:4px;background:var(--gray);display:inline-grid;place-items:center;
+  font-size:9px;font-weight:600;color:var(--ink);flex:none}
+.info-row .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 操作卡 */
+.action-card{padding:10px}
+.status-row{display:flex;gap:6px;margin-bottom:10px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:400;color:var(--ink2);
+  background:var(--gray);border-radius:8px;padding:4px 8px;line-height:1.2}
+.pill .dot{width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.5);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.45)}70%{box-shadow:0 0 0 5px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.social-row{display:flex;gap:5px;justify-content:center;margin-bottom:10px}
+.icon-btn{width:38px;height:38px;border-radius:12px;background:var(--card);border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--ink);cursor:pointer;transition:transform .2s,border-color .2s,background .2s;flex:none}
+.icon-btn svg{width:17px;height:17px}
+.icon-btn:hover{transform:translateY(-2px);border-color:var(--blue);color:var(--blue)}
+.mobile-ctrl{display:none}
+.hire-btn{display:flex;align-items:center;justify-content:center;width:100%;height:40px;border-radius:12px;
+  background:#0e0e0f;color:#fff;font-size:15px;font-weight:600;letter-spacing:2px;text-indent:2px;transition:transform .2s,background .2s}
+.hire-btn:hover{background:#000;transform:translateY(-1px)}
+[data-theme="dark"] .hire-btn{background:#f5f5f7;color:#0e0e0f}
+[data-theme="dark"] .hire-btn:hover{background:#fff}
+
+/* ---------- About ---------- */
+.about-text p{font-size:16px;font-weight:400;line-height:26.4px;color:var(--ink2);margin-bottom:12px}
+.about-text p:last-child{margin-bottom:0}
+.about-text strong{font-weight:500;color:var(--ink)}
+
+/* ---------- Skills ---------- */
+.skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.skill-card{background:var(--card);border-radius:var(--radius);padding:6px;display:flex;align-items:center;gap:10px;min-height:56px;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease}
+.skill-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.skill-ico{width:44px;height:44px;flex:none;border-radius:8px;background:var(--gray);display:grid;place-items:center;color:var(--ink)}
+.skill-ico svg{width:28px;height:28px}
+.skill-info{flex:1;min-width:0}
+.skill-name{font-size:16px;font-weight:500;line-height:19px;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars{display:flex;gap:2px}
+.bar{width:5px;height:5px;border-radius:1px;background:var(--gray2)}
+.skill-grid.animate .bar{animation:barPop .42s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--rd,0ms) + var(--bd,0ms))}
+.skill-grid.animate .bar.on{background:var(--blue)}
+@keyframes barPop{0%{opacity:0;transform:scale(.3)}60%{opacity:1;transform:scale(1.25)}100%{opacity:1;transform:scale(1)}}
+.skill-grid.animate .skill-ico{animation:icoPop .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--rd,0ms)}
+@keyframes icoPop{0%{transform:scale(.4) rotate(-10deg);opacity:0}60%{transform:scale(1.12) rotate(3deg)}100%{transform:scale(1) rotate(0);opacity:1}}
+/* 技能图标内蓝色元素动效（对齐 MonoCV：横线描绘 / 斜杠与对勾闪烁 / 圆点与播放键脉冲） */
+.skill-grid.animate .ico-draw{stroke:var(--blue);stroke-dasharray:1;animation:icoDraw 2.8s cubic-bezier(.6,0,.3,1) infinite}
+.skill-grid.animate .ico-blink{stroke:var(--blue);animation:icoBlink 1.2s ease-in-out infinite}
+.skill-grid.animate .ico-pulse{fill:var(--blue);stroke:none;transform-box:fill-box;transform-origin:center;animation:icoPulse 2.4s ease-in-out infinite}
+.skill-grid.animate .ico-play{fill:var(--blue);stroke:none;transform-box:fill-box;transform-origin:center;animation:icoPulse 2.2s ease-in-out infinite}
+.skill-grid.animate .ico-a{stroke:var(--blue);transform-box:fill-box;transform-origin:center;animation:icoPulse 2.6s ease-in-out infinite}
+@keyframes icoDraw{0%{stroke-dashoffset:1}42%{stroke-dashoffset:0}78%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+@keyframes icoBlink{0%,100%{opacity:1}50%{opacity:.15}}
+@keyframes icoPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.82);opacity:.6}}
+@media (prefers-reduced-motion:reduce){
+  .skill-grid.animate .ico-draw,.skill-grid.animate .ico-blink,.skill-grid.animate .ico-pulse,.skill-grid.animate .ico-play,.skill-grid.animate .ico-a{animation:none}
+}
+
+/* ---------- Experience ---------- */
+.exp-list{display:flex;flex-direction:column;gap:12px}
+.exp-card{background:var(--card);border-radius:var(--radius);padding:6px;box-shadow:var(--shadow);overflow:hidden}
+.exp-head{display:flex;align-items:center;gap:12px;padding:6px;cursor:pointer;user-select:none}
+.exp-logo{width:44px;height:44px;flex:none;border-radius:10px;background:var(--gray);display:grid;place-items:center;font-size:16px;font-weight:600;color:var(--ink)}
+.exp-logo.brand{background:#fff;border:1px solid rgba(16,24,40,.10);padding:5px;overflow:hidden;box-shadow:0 1px 2px rgba(16,24,40,.06)}
+.exp-logo.brand img{width:100%;height:100%;object-fit:contain;display:block}
+.exp-logo.brand.mark img{width:82%;height:82%}
+[data-theme="dark"] .exp-logo.brand{border-color:rgba(255,255,255,.16);box-shadow:0 1px 3px rgba(0,0,0,.45)}
+.exp-main{flex:1;min-width:0}
+.exp-company{font-size:16px;font-weight:500;letter-spacing:-.16px;line-height:1.3;display:flex;align-items:center;gap:6px;min-width:0}
+.exp-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.exp-tag{flex:none;font-size:11px;font-weight:400;color:var(--ink3)}
+.exp-role{font-size:13px;font-weight:400;color:var(--ink2);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.exp-time{font-size:12px;font-weight:400;color:var(--ink3);white-space:nowrap;text-align:right;display:flex;align-items:center;gap:5px;justify-content:flex-end}
+.live-dot{width:6px;height:6px;border-radius:50%;background:#22c55e;flex:none;animation:pulse 2s infinite}
+.exp-chev{width:32px;height:32px;flex:none;border-radius:8px;background:var(--gray);display:grid;place-items:center;color:var(--ink);transition:transform .3s ease}
+.exp-chev svg{width:15px;height:15px}
+.exp-card.open .exp-chev{transform:rotate(180deg)}
+.exp-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s cubic-bezier(.4,0,.2,1)}
+.exp-panel-inner{overflow:hidden;min-height:0}
+.exp-card.open .exp-panel{grid-template-rows:1fr}
+.exp-bullets{padding:2px 12px 14px 62px}
+.exp-bullets li{list-style:none;position:relative;font-size:13.5px;line-height:1.75;color:var(--ink2);padding-left:14px;margin-bottom:8px}
+.exp-bullets li:last-child{margin-bottom:0}
+.exp-bullets li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--blue)}
+
+/* ---------- Tech Stack ---------- */
+.tech-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.tech-tile{height:68px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);display:grid;place-items:center;transition:transform .25s,box-shadow .25s}
+.tech-tile:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tech-tile img{width:28px;height:28px;object-fit:contain}
+.tech-tile.mono span{font-size:15px;font-weight:600;letter-spacing:-.5px}
+[data-theme="dark"] .tech-tile img.invert-dark{filter:invert(1)}
+
+/* ---------- Works / Projects ---------- */
+.works-tabs{display:inline-flex;background:var(--gray);border-radius:12px;padding:4px;gap:2px;margin:2px 0 18px}
+.wt-tab{border:0;background:transparent;padding:8px 16px;border-radius:9px;font-size:13px;font-weight:500;color:var(--ink3);cursor:pointer;transition:all .25s;white-space:nowrap}
+.wt-tab.active{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.filter-row{display:flex;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.fchip{border:1px solid var(--line);background:var(--card);color:var(--ink2);font-size:12px;font-weight:400;
+  padding:6px 12px;border-radius:999px;cursor:pointer;transition:all .2s}
+.fchip:hover{border-color:var(--blue);color:var(--blue)}
+.fchip.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.dir-sub{font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--ink3);margin:22px 0 2px;display:flex;align-items:center;gap:10px}
+.dir-sub::after{content:"";flex:1;height:1px;background:var(--line)}
+.group-title{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;margin:18px 0 10px;color:var(--ink)}
+.group-title::before{content:"";width:3px;height:12px;border-radius:2px;background:var(--blue);flex:none}
+.card-row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;scrollbar-width:none}
+.card-row::-webkit-scrollbar{display:none}
+.pcard{flex:0 0 200px;width:200px;height:303px;background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 1px 2px rgba(0,0,0,.05);text-decoration:none;color:var(--ink);display:flex;flex-direction:column;
+  overflow:hidden;scroll-snap-align:start;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s}
+.pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:rgba(37,99,235,.35)}
+.pcard-cover{position:relative;height:149px;margin:4px 4px 0;border-radius:12px;overflow:hidden;background:var(--gray);flex:none}
+.pcard-cover img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.pcard:hover .pcard-cover img{transform:scale(1.05)}
+.pcard-body{padding:10px 10px 10px;display:flex;flex-direction:column;flex:1;min-height:0}
+.pcard-body h4{font-size:16px;font-weight:500;line-height:19.2px;letter-spacing:-.16px;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pcard-body p{font-size:14px;font-weight:400;line-height:19.6px;color:var(--ink2);margin-bottom:8px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pcard-foot{margin-top:auto;display:flex;align-items:center;gap:6px}
+.chip{font-size:12px;line-height:1;padding:5px 8px;border-radius:6px;background:var(--gray);color:var(--ink2);white-space:nowrap}
+.pcard-arrow{margin-left:auto;width:28px;height:28px;border-radius:6px;background:var(--gray);display:grid;place-items:center;color:var(--ink);flex:none;transition:background .25s,color .25s}
+.pcard-arrow svg{width:14px;height:14px}
+.pcard:hover .pcard-arrow{background:var(--blue);color:#fff}
+.pcard:hover{transition-duration:.28s}
+.pcard:active{transform:scale(.97);transition-duration:.12s}
+.pcard.reveal{transition-delay:var(--rd,0ms)}
+/* 统一设计封面：视频/案例等无成品海报的卡片，沿用全站浅蓝紫设计语言 */
+.dcv{position:absolute;inset:0;overflow:hidden;border-radius:12px;display:flex;flex-direction:column;
+  background:linear-gradient(135deg,#D8E7FF 0%,#E3E2FF 46%,#F2E3FF 100%)}
+.dcv::before{content:"";position:absolute;width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,255,255,0) 70%);top:-48px;left:-36px}
+.dcv::after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;
+  background:radial-gradient(circle,rgba(150,120,255,.28),rgba(150,120,255,0) 70%);bottom:-46px;right:-34px}
+.dcv-tex{position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,rgba(37,99,235,.05) 0 1px,transparent 1px 7px)}
+.dcv-head{position:relative;z-index:2;padding:8px 10px 0}
+.dcv-row{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.dcv-tag{display:inline-flex;align-items:center;font-size:9px;font-weight:600;letter-spacing:.02em;color:#fff;
+  background:linear-gradient(135deg,#3B82F6,#7C3AED);padding:2.5px 7px;border-radius:999px;
+  box-shadow:0 2px 6px rgba(99,102,241,.35);white-space:nowrap;line-height:1.3;flex:none}
+.dcv-meta{font-size:8.5px;font-weight:600;color:#5A6480;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right}
+.dcv-media{position:relative;z-index:2;margin:5px 10px 10px;flex:1;border-radius:9px;overflow:hidden;
+  border:2px solid #fff;box-shadow:0 5px 13px rgba(50,60,150,.25);background:#dbe4ff}
+.dcv-badge{position:absolute;right:6px;bottom:6px;width:24px;height:24px;border-radius:50%;
+  background:rgba(255,255,255,.95);display:grid;place-items:center;box-shadow:0 2px 8px rgba(20,30,80,.35);z-index:3}
+.dcv-badge.play::after{content:"";border-style:solid;border-width:5px 0 5px 8px;border-color:transparent transparent transparent #2563EB;margin-left:2px}
+.dcv-badge.doc svg{width:13px;height:13px;color:#2563EB}
+.works-panel:not([hidden]){animation:panelIn .42s cubic-bezier(.2,.7,.2,1)}
+@keyframes panelIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- Education ---------- */
+.edu-card{background:var(--card);border-radius:var(--radius);padding:6px;box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden}
+.edu-card:last-child{margin-bottom:0}
+
+/* ---------- Recognition ---------- */
+.rec-grid{display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 8px}
+.rec-col{padding:0 16px;text-align:center;border-left:1px solid var(--line)}
+.rec-col:first-child{border-left:0}
+.rec-ico{width:38px;height:38px;margin:0 auto 10px;border-radius:10px;background:var(--gray);display:grid;place-items:center;color:var(--ink)}
+.rec-ico svg{width:19px;height:19px}
+.rec-title{font-size:13px;font-weight:500;line-height:1.45;margin-bottom:4px}
+.rec-sub{font-size:12px;color:var(--ink3);line-height:1.5}
+
+/* ---------- Links ---------- */
+.links-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.link-card{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;font-size:14px;font-weight:500;box-shadow:var(--shadow);transition:transform .25s,border-color .25s;cursor:pointer}
+.link-card:hover{transform:translateY(-2px);border-color:rgba(37,99,235,.35)}
+.lc-ico{width:34px;height:34px;border-radius:9px;background:var(--gray);display:grid;place-items:center;flex:none;color:var(--ink)}
+.lc-ico svg{width:17px;height:17px}
+.lc-arrow{margin-left:auto;color:var(--ink3);display:grid;place-items:center}
+.lc-arrow svg{width:15px;height:15px}
+
+/* ---------- Contact ---------- */
+.topic-row{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.topic-pill{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 14px;font-size:13px;color:var(--ink2);cursor:pointer;transition:all .2s}
+.topic-pill:hover{border-color:var(--blue);color:var(--blue)}
+.topic-pill.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;font-weight:500;margin-bottom:8px}
+.field input,.field textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:12px 14px;font-size:14px;font-family:inherit;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.field textarea{min-height:120px;resize:vertical;line-height:1.7}
+.field input::placeholder,.field textarea::placeholder{color:var(--ink3)}
+.field input:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
+.send-btn{width:100%;height:52px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);
+  font-size:14px;font-weight:600;letter-spacing:.84px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .2s,opacity .2s}
+.send-btn:hover{transform:translateY(-1px);opacity:.92}
+.send-btn svg{width:16px;height:16px}
+.contact-foot{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:12px;color:var(--ink3);flex-wrap:wrap}
+.contact-foot a{color:var(--blue);text-decoration:none}
+.contact-foot a:hover{text-decoration:underline}
+.reply{display:inline-flex;align-items:center;gap:5px}
+.reply svg{width:13px;height:13px}
+
+/* ---------- Footer ---------- */
+.footer{display:flex;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink3);margin-top:8px;flex-wrap:wrap}
+
+/* ---------- 详情页 ---------- */
+.detail-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
+.back-btn,.live-btn{display:inline-flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:9px 14px;font-size:13px;font-weight:500;color:var(--ink);box-shadow:var(--shadow);cursor:pointer;transition:transform .2s,border-color .2s}
+.back-btn svg,.live-btn svg{width:14px;height:14px}
+.back-btn:hover,.live-btn:hover{transform:translateY(-1px);border-color:var(--blue)}
+.detail-title{font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin-bottom:8px}
+.detail-sub{font-size:16px;line-height:1.65;color:var(--ink2);margin-bottom:22px}
+.detail-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.meta-card{background:var(--card);border-radius:16px;padding:15px 16px;box-shadow:var(--shadow)}
+.meta-card .k{font-size:11px;font-weight:500;letter-spacing:.08em;color:var(--ink3);margin-bottom:6px}
+.meta-card .v{font-size:14px;font-weight:400;color:var(--ink);line-height:1.5}
+.detail-block{margin-bottom:34px}
+.detail-block>.sec-label{margin-bottom:14px}
+.story h4{font-size:16px;font-weight:500;margin:18px 0 8px}
+.story h4:first-child{margin-top:0}
+.story p{font-size:14px;line-height:1.85;color:var(--ink2);margin-bottom:12px}
+.placeholder-note{display:flex;gap:10px;align-items:flex-start;background:var(--gray);border:1px dashed var(--line);
+  border-radius:12px;padding:12px 14px;font-size:12.5px;line-height:1.7;color:var(--ink2);margin-bottom:24px}
+.placeholder-note svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--blue)}
+.detail-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.detail-metrics.is-solo{grid-template-columns:1fr}
+.detail-metrics.is-solo .dm{max-width:360px;margin:0 auto;text-align:center}
+.dm{background:var(--card);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.dm .n{font-size:24px;font-weight:600;letter-spacing:-.02em;line-height:1.2;font-variant-numeric:tabular-nums}
+.dm .n.placeholder{color:var(--ink3);font-size:18px;font-weight:500}
+.dm .l{font-size:12px;color:var(--ink3);margin-top:5px;line-height:1.4}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gallery .g-main{grid-column:1/-1;aspect-ratio:16/9}
+.gallery .g-item{aspect-ratio:16/10}
+.gallery .g-cell{border-radius:12px;overflow:hidden;background:var(--gray)}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery .g-cell:hover img{transform:scale(1.04)}
+/* ---------- 真实案例画廊 / 提示条 / 灯箱（第九轮） ---------- */
+.case-gallery{display:flex;flex-direction:column;gap:14px}
+.case-gallery figure{margin:0;border-radius:14px;overflow:hidden;background:var(--gray);border:1px solid var(--line);box-shadow:var(--shadow)}
+.case-gallery img{display:block;width:100%;height:auto;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.case-gallery figure:hover img{transform:scale(1.012)}
+.case-gallery figcaption{font-size:12px;line-height:1.6;color:var(--ink3);padding:9px 14px;border-top:1px solid var(--line);background:var(--card);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.g-cap{flex:1;min-width:0}
+.g-link{flex:none;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--blue);text-decoration:none;white-space:nowrap;padding:2px 0}
+.g-link:hover{text-decoration:underline}
+.g-link svg{width:12px;height:12px;flex:none}
+.g-group{font-size:13px;font-weight:600;color:var(--ink);padding:2px 0 2px 10px;border-left:3px solid var(--blue);line-height:1.4;margin-top:8px}
+.case-gallery .g-group:first-child{margin-top:0}
+@media (max-width:640px){.case-gallery figcaption{flex-direction:column;align-items:flex-start;gap:6px}.g-link{white-space:normal}}
+.g-stack{display:flex;flex-direction:column;gap:14px}
+.g-grid{columns:3;column-gap:10px}
+.g-grid figure{break-inside:avoid;margin:0 0 10px;border-radius:12px;overflow:hidden;background:var(--gray);border:1px solid var(--line);box-shadow:var(--shadow)}
+.g-grid img{width:100%;height:auto;display:block;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.g-grid figure:hover img{transform:scale(1.03)}
+.g-grid figcaption{font-size:11px;padding:7px 10px;gap:8px}
+.case-gallery img.g-tall{width:auto;max-width:100%;max-height:78vh;margin:0 auto}
+.g-stack figure.tall-fig{align-self:center;width:auto;max-width:100%}
+@media (max-width:760px){.g-grid{columns:2}}
+@media (max-width:480px){.g-grid{columns:1}}
+.g-note{display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.65;color:var(--ink3);background:rgba(37,99,235,.06);border:1px solid rgba(37,99,235,.16);border-radius:10px;padding:8px 12px;margin:4px 0 2px 10px}.case-gallery>.g-note:first-child{margin-left:0;margin-top:0;margin-bottom:10px}.case-gallery>.g-note:first-child+.g-group{margin-top:0}
+.g-note svg{width:14px;height:14px;flex:none;margin-top:2px;color:var(--blue)}
+.g-wxgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g-wxgrid figure{margin:0;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.g-wxgrid figure:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(15,23,42,.10)}
+.g-wxgrid .wx-img{width:100%;aspect-ratio:2.35/1;object-fit:cover;display:block;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.g-wxgrid figure:hover .wx-img{transform:scale(1.03)}
+.g-wxgrid figcaption{font-size:12px;padding:9px 12px;line-height:1.55}
+.g-grid-2{columns:2}
+.g-poster3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.g-poster3 figure{margin:0;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.g-poster3 figure:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(15,23,42,.10)}
+.g-poster3 img{width:100%;height:auto;display:block;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.g-poster3 figure:hover img{transform:scale(1.03)}
+.g-poster3 figcaption{font-size:11.5px;padding:8px 10px;line-height:1.5}
+@media (max-width:640px){.g-wxgrid{grid-template-columns:1fr;gap:10px}.g-note{margin-left:0}.g-grid-2{columns:1}.g-poster3{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+@media (max-width:420px){.g-poster3{grid-template-columns:1fr}}
+.g-poster2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g-poster2 figure{margin:0;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.g-poster2 figure:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(15,23,42,.10)}
+.g-poster2 img{width:100%;height:auto;display:block;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.g-poster2 figure:hover img{transform:scale(1.03)}
+.g-poster2 figcaption{font-size:11.5px;padding:8px 10px;line-height:1.5}
+@media (max-width:640px){.g-poster2{gap:10px}}
+@media (max-width:420px){.g-poster2{grid-template-columns:1fr}}
+/* 合并海报墙：两列瀑布流、无小字、紧凑聚集、人物/品牌交错 */
+.poster-wall{columns:2;column-gap:10px}
+.poster-wall figure{break-inside:avoid;margin:0 0 10px;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.poster-wall figure:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(15,23,42,.10)}
+.poster-wall img{width:100%;height:auto;display:block;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.poster-wall figure:hover img{transform:scale(1.03)}
+@media (max-width:640px){.poster-wall{column-gap:8px}.poster-wall figure{margin-bottom:8px;border-radius:10px}}
+/* SIM 卡：海报 + 流程长图混合瀑布流（桌面 3 列 / 移动 2 列，按自然比例穿插，长图不单独全宽放大） */
+.g-mix{columns:3;column-gap:10px}
+.g-mix figure{break-inside:avoid;margin:0 0 10px;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.g-mix figure:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(15,23,42,.10)}
+.g-mix img{width:100%;height:auto;display:block;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.g-mix figure:hover img{transform:scale(1.03)}
+.g-mix.masonry{display:flex;align-items:flex-start;column-count:auto;gap:10px}
+.g-mix.masonry .mcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:10px}
+.g-mix.masonry figure{margin:0;width:100%}
+@media (max-width:640px){.g-mix{columns:2;column-gap:8px}.g-mix figure{margin-bottom:8px;border-radius:10px}.g-mix.masonry{gap:8px}.g-mix.masonry .mcol{gap:8px}}
+.detail-block[hidden]{display:none}
+.video-figure video{display:block;width:100%;height:auto;background:#000}
+.video-figure video:focus{outline:none}
+.video-list{gap:18px}
+.video-figure.has-detail figcaption{display:block;padding:14px 16px 16px}
+.v-title{font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.5;margin:0 0 6px}
+.v-summary{font-size:13px;line-height:1.78;color:var(--ink2);margin:0}
+@media (max-width:640px){.video-list{gap:14px}.video-figure.has-detail figcaption{padding:12px 13px 14px}.v-title{font-size:14px}.v-summary{font-size:12.5px;line-height:1.7}}
+.detail-notice{display:flex;gap:10px;align-items:flex-start;background:linear-gradient(180deg,rgba(37,99,235,.08),rgba(37,99,235,.03));border:1px solid rgba(37,99,235,.22);border-radius:12px;padding:12px 14px;font-size:12.5px;line-height:1.7;color:var(--ink2);margin-bottom:24px}
+.detail-notice svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--blue)}
+.detail-notice[hidden]{display:none}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(12,14,22,.88);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:4vh 4vw;cursor:zoom-out}
+.lightbox[hidden]{display:none}
+.lightbox img{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 24px 80px rgba(0,0,0,.55);cursor:default}
+.lightbox .lb-close{position:absolute;top:18px;right:22px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.lightbox .lb-close:hover{background:rgba(255,255,255,.24)}
+@media (max-width:640px){.case-gallery{gap:10px}.detail-notice{font-size:12px;padding:10px 12px}}
+/* 稿件文章卡片（综述 / 研发 / 一线） */
+.article-list{display:flex;flex-direction:column;gap:14px}
+.article-list>.g-note{margin:0 0 2px}
+.art-card{display:grid;grid-template-columns:248px 1fr;gap:16px;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:inherit;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.art-card:hover{transform:translateY(-2px);border-color:rgba(37,99,235,.42);box-shadow:0 14px 34px rgba(20,40,90,.10)}
+.art-card:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.art-cover{border-radius:10px;overflow:hidden;background:var(--gray);aspect-ratio:16/9;flex:none;width:100%;align-self:center}
+.art-cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.art-card:hover .art-cover img{transform:scale(1.05)}
+.art-body{display:flex;flex-direction:column;min-width:0;padding:2px 8px 2px 0}
+.art-title{font-size:16px;font-weight:600;line-height:1.45;color:var(--ink);margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.art-summary{font-size:13.5px;line-height:1.75;color:var(--ink2);margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.art-cta{margin-top:auto;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--blue)}
+.art-cta svg{width:14px;height:14px;flex:none}
+.detail-metrics.is-duo{grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px;margin:0 auto}
+.detail-metrics.is-duo .dm{text-align:center}
+.lightbox.lb-tall{overflow-y:auto;align-items:flex-start;padding:56px 4vw 48px;cursor:default}
+.lightbox.lb-tall img{max-height:none;width:100%;max-width:880px;height:auto;border-radius:12px}
+.lightbox.lb-tall .lb-close{position:fixed}
+@media (max-width:640px){
+  .art-card{grid-template-columns:1fr;gap:10px;padding:10px}
+  .art-body{padding:0 2px 2px}
+  .art-summary{-webkit-line-clamp:4}
+  .detail-metrics.is-duo{grid-template-columns:1fr;max-width:360px}
+  .lightbox.lb-tall{padding:52px 12px 36px}
+}
+
+.next-card{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:10px 14px 10px 10px;box-shadow:var(--shadow);transition:transform .25s,border-color .25s}
+.next-card:hover{transform:translateY(-2px);border-color:rgba(37,99,235,.35)}
+.next-card img{width:48px;height:48px;border-radius:10px;object-fit:cover;flex:none}
+.next-card .nt{flex:1;min-width:0}
+.next-card h5{font-size:14px;font-weight:500;margin-bottom:2px}
+.next-card p{font-size:12px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.next-card .nc-arrow{color:var(--ink3);flex:none}
+.next-card .nc-arrow svg{width:16px;height:16px}
+
+/* ---------- 右下控件胶囊 ---------- */
+.control-pill{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:2px;
+  background:#0e0e0f;border-radius:999px;padding:4px;height:30px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.control-pill button{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;background:transparent;border:0;cursor:pointer;transition:background .2s}
+.control-pill button:hover{background:rgba(255,255,255,.16)}
+.control-pill svg{width:14px;height:14px}
+.control-pill .cp-sep{width:1px;height:14px;background:rgba(255,255,255,.18)}
+
+/* ---------- 微信弹层 ---------- */
+.pop{position:fixed;z-index:80;background:#0e0e0f;color:#fff;font-size:12px;line-height:1.6;padding:10px 12px;
+  border-radius:10px;max-width:230px;box-shadow:0 10px 30px rgba(0,0,0,.3);display:none}
+.pop.show{display:block;animation:popIn .2s ease}
+.pop b{display:block;font-size:12.5px;margin-bottom:2px}
+.pop span{color:rgba(255,255,255,.65)}
+.pop .wx-copy{display:inline-block;cursor:pointer;border-bottom:1px dashed rgba(255,255,255,.35);transition:color .2s}
+.pop .wx-copy:hover{color:#fff}
+@keyframes popIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ---------- 滚动显现 ---------- */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rd,0ms)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.pcard:hover .pcard-cover img{transform:none}}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1100px){
+  .shell{grid-template-columns:1fr;width:100%;max-width:720px;padding:0 20px}
+  .profile-col{padding:28px 0 0}
+  .profile-sticky{position:static;width:100%;max-width:460px;margin:0 auto}
+  .body-col{padding:36px 0 60px}
+  .ruler{display:none}
+}
+@media (max-width:640px){
+  .profile-card{padding:10px}
+  .photo{width:80%;max-width:270px;height:auto;aspect-ratio:2/3;border-radius:16px;margin:4px auto 0}
+  .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .metric{flex:none;border-left:1px solid var(--line)}
+  .metric:first-child{border-left:0}
+  .metric:not(:first-child)::before{display:none}
+  .metric span{font-size:12px}
+  .name{font-size:22px}
+  .skill-grid{grid-template-columns:1fr}
+  .tech-grid{grid-template-columns:repeat(5,1fr);gap:8px}
+  .tech-tile{height:58px}
+  .tech-tile img{width:24px;height:24px}
+  .tech-tile.mono span{font-size:13px}
+  .links-grid{grid-template-columns:1fr}
+  .detail-meta{grid-template-columns:1fr}
+  .detail-metrics{grid-template-columns:1fr}
+  .rec-grid{grid-template-columns:1fr;gap:16px;padding:20px}
+  .rec-col{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}
+  .rec-col:first-child{border-top:0;padding-top:0}
+  .exp-bullets{padding-left:12px}
+  .exp-time{display:none}
+  .detail-title{font-size:24px}
+  .control-pill{display:none}
+  .mobile-ctrl{display:grid}
+  .footer{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 尺子 ===== -->
+<div class="ruler ruler-left" aria-hidden="true"><div class="ruler-track" id="trackL"></div></div>
+<div class="ruler ruler-right" aria-hidden="true"><div class="ruler-track" id="trackR"></div></div>
+
+<div class="shell">
+
+  <!-- ================= 左栏：固定名片卡 ================= -->
+  <aside class="profile-col">
+    <div class="profile-sticky">
+      <header class="card profile-card reveal">
+        <div class="photo">
+          <img src="assets/UbJSbL5gVosv7HxEAPdcM9rLnRe.jpg" alt="刘佳华职业照">
+        </div>
+        <h1 class="name">刘佳华</h1>
+        <p class="role">覆盖 <span class="nw">B 端产品营销</span> / <span class="nw">企业品牌内宣</span> /<br><span class="nw">C 端新媒体</span>三类场景。</p>
+        <div class="metrics">
+          <div class="metric"><b data-count="5" data-suffix="">0</b><span>年经验</span></div>
+          <div class="metric"><b data-count="80" data-suffix="+">0</b><span>移周刊专题</span></div>
+          <div class="metric"><b data-count="16000" data-suffix="+">0</b><span>公众号涨粉</span></div>
+        </div>
+        <div class="info-rows">
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            <span class="lbl">目前任职于</span>
+            <span class="company"><i class="logo-mono">联</i><span class="txt">联想</span></span>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="txt">北京 · Beijing</span>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+            <span class="txt">中文 · English CET-4</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="card action-card reveal">
+        <div class="status-row">
+          <span class="pill"><i class="dot"></i>看新机会</span>
+          <span class="pill">北京 · 可面议</span>
+        </div>
+        <div class="social-row">
+          <a class="icon-btn" href="mailto:liujiahua221@163.com" aria-label="发送邮件" title="邮箱">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+          <a class="icon-btn" href="tel:19520165695" aria-label="拨打电话" title="电话">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a class="icon-btn" href="assets/IxxXb2ilooYMxQxTJsMcEn3Gnbd.pdf" download="刘佳华简历-12.11.pdf" aria-label="下载简历" title="下载简历 PDF">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </a>
+          <button class="icon-btn" id="wechatBtn" aria-label="微信" title="微信">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </button>
+          <button class="icon-btn mobile-ctrl" data-action="sound" aria-label="声音开关">
+            <svg class="ic-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            <svg class="ic-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" hidden><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+          </button>
+          <button class="icon-btn mobile-ctrl" data-action="theme" aria-label="切换主题">
+            <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+        </div>
+        <a class="hire-btn" href="mailto:liujiahua221@163.com?subject=%E6%B1%82%E8%81%8C%E6%B2%9F%E9%80%9A%EF%BC%88%E6%9D%A5%E8%87%AA%E4%BD%9C%E5%93%81%E9%9B%86%E7%BD%91%E7%AB%99%EF%BC%89">联系我</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ================= 右栏：内容 ================= -->
+  <main class="body-col">
+
+    <!-- ========== 首页视图 ========== -->
+    <div id="homeView">
+
+      <!-- ABOUT -->
+      <section class="sec reveal" id="about">
+        <span class="sec-label">ABOUT</span>
+        <div class="about-text">
+          <p>先后深耕<strong>通信、汽车金融、AI 产品</strong>等领域，内容覆盖 <strong>B 端产品营销、企业品牌内宣、C 端新媒体</strong>三类场景，擅长围绕业务需求搭建内容体系。</p>
+          <p><strong>专题策划、原创撰稿、多语言本地化、用户手册从 0 到 1 搭建</strong>均可独立落地，能产出图文、海报、短视频、H5、HTML 等多形态物料。熟悉内容审核、合规风控与标准化流程，可跨产品线、跨团队对齐需求，推进宣传页面、内容资产库与标杆案例沉淀。</p>
+          <p>熟练使用 Figma、Canva、剪映、SharePoint，善用 AI 辅助文案校对、创意构思、海报草稿与视频粗剪，以用户视角输出内容，保障交付质量与落地时效。</p>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="sec reveal" id="skills">
+        <span class="sec-label">SKILLS</span>
+        <div class="skill-grid" id="skillGrid"></div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="sec reveal" id="experience">
+        <span class="sec-label">EXPERIENCE</span>
+        <div class="exp-list">
+
+          <article class="exp-card">
+            <div class="exp-head">
+              <div class="exp-logo brand"><img src="assets/BrZ1bWJQWoqtnLxD1VFc7N84nsW.png" alt="联想集团 Logo" loading="lazy"></div>
+              <div class="exp-main">
+                <div class="exp-company"><span class="exp-name">联想集团有限公司</span><span class="exp-tag">（外包）</span></div>
+                <div class="exp-role">内容运营 · MyAI</div>
+              </div>
+              <div class="exp-time"><i class="live-dot"></i>2025.09 – 至今</div>
+              <div class="exp-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+            </div>
+            <div class="exp-panel"><div class="exp-panel-inner">
+              <ul class="exp-bullets">
+                <li>服务联想 MyAI 产品团队，承接 MyAI、AI Builder、T&amp;E Agent 及 SkillHub 平台内容运营与营销宣发，负责中英文培训课件开发并参与培训支持，同步开展中英多语言本地化，对接多条产品线需求，协同跨部门落地宣传项目、沉淀标杆客户案例。</li>
+                <li>按产品线需求产出 HTML 邮件、长图、海报等多元宣传物料，覆盖产品更新、技能推广、用户招募等场景，累计交付 10+ 套整合营销物料；独立完成十余条视频从脚本、配音到剪辑全链路，用于产品介绍、培训与活动总结。</li>
+                <li>主导用户手册 0-1 搭建，统筹内容规划、撰稿、配图、内嵌教学视频，输出页面 HTML 交付技术落地；使用 Figma、Canva、剪映制作宣传素材，搭建 SharePoint 宣传页面，维护 Newsletter 与社区内容。</li>
+                <li>依托 SharePoint 统筹内容资产，常态化对齐多方需求，保障多产品线宣传物料、文档按期交付。</li>
+              </ul>
+            </div></div>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-head">
+              <div class="exp-logo brand"><img src="assets/HkXJb2B0ko4aEWxUdXbcKKDFn8g.png" alt="卓望信息技术 Logo" loading="lazy"></div>
+              <div class="exp-main">
+                <div class="exp-company"><span class="exp-name" title="卓望信息技术（北京）有限公司">卓望信息技术（北京）</span><span class="exp-tag">（外包）</span></div>
+                <div class="exp-role">品牌内宣 · 中国移动《移周刊》</div>
+              </div>
+              <div class="exp-time">2023.07 – 2025.02</div>
+              <div class="exp-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+            </div>
+            <div class="exp-panel"><div class="exp-panel-inner">
+              <ul class="exp-bullets">
+                <li>统筹中国移动内刊《移周刊》全流程运营，围绕公司重点战略、发展导向策划专题报道 80+ 期，对接 50 余家省专公司深度组稿，完成“选题-采编-设计-分发”全链路管理，单期触达员工超 50 万人次。</li>
+                <li>搭建“图文 + 短视频 + 海报”多元化文化传播体系，每周稳定产出 3 篇原创稿件，其中 10 余篇刊发于《人民邮电》等央级媒体。</li>
+                <li>负责总部电梯间宣传视频、海报的内容审核与上架管理，梳理优化内容审核标准流程；全年审核发布战略宣贯、文化品牌类视频 245 支、电子海报 436 张，保障信息安全传达，有效拦截 5 起内容风险事件。</li>
+              </ul>
+            </div></div>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-head">
+              <div class="exp-logo brand mark"><img src="assets/LFaobvVp4oLYGgxA9QbcArvenKd.png" alt="联通在线 Logo" loading="lazy"></div>
+              <div class="exp-main">
+                <div class="exp-company"><span class="exp-name" title="联通在线信息科技有限公司">联通在线信息科技</span><span class="exp-tag">（外包）</span></div>
+                <div class="exp-role">新媒体运营 · 超级 SIM 卡</div>
+              </div>
+              <div class="exp-time">2022.01 – 2023.03</div>
+              <div class="exp-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+            </div>
+            <div class="exp-panel"><div class="exp-panel-inner">
+              <ul class="exp-bullets">
+                <li>负责超级 SIM 卡公众号内容策划与运营，结合产品上新节奏、竞品与行业热点产出原创业务科普内容，实现公众号粉丝增长 16000+。</li>
+                <li>输出产品 FAQ、业务说明文档、宣传白皮书，搭建产品素材库，沉淀标准化内容物料，支撑售前、销售团队对外业务宣讲。</li>
+                <li>参与展会、产品发布会、行业赛事筹备，负责申报材料、配套宣传文档撰写；活动结束后完成信息收集、数据分析与复盘报告，量化评估传播成效。</li>
+              </ul>
+            </div></div>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-head">
+              <div class="exp-logo brand"><img src="assets/Z8YSbvHxHokNkWx5t3ucpmgynqe.png" alt="北京达观经纬广告 Logo" loading="lazy"></div>
+              <div class="exp-main">
+                <div class="exp-company">北京达观经纬广告有限公司</div>
+                <div class="exp-role">AM 事业部 · 大众汽车金融</div>
+              </div>
+              <div class="exp-time">2021.06 – 2021.11</div>
+              <div class="exp-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+            </div>
+            <div class="exp-panel"><div class="exp-panel-inner">
+              <ul class="exp-bullets">
+                <li>主导大众汽车金融“融耀合伙人”经销商培训项目全链路传播，独立输出创意方案、制定传播排期并跟进落地，保障 10 余项关键节点 100% 按期交付。</li>
+                <li>独立完成活动 H5 策划，配套产出 12 篇原创图文，支撑全国 8 城线下经销商培训会落地，项目零事故，助力客户 KPI 完成率达 130%。</li>
+                <li>搭建“红黄蓝”三级舆情预警响应机制，针对金融合规、服务投诉、政策误读等高风险场景制定预案，将客诉处置时效由 48 小时压缩至 6 小时。</li>
+              </ul>
+            </div></div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- TECH STACK -->
+      <section class="sec reveal" id="tech">
+        <span class="sec-label">TECH STACK</span>
+        <div class="tech-grid" id="techGrid"></div>
+      </section>
+
+      <!-- WORKS / PROJECTS -->
+      <section class="sec reveal" id="works">
+        <span class="sec-label">PROJECTS</span>
+        <div class="works-tabs" role="tablist" aria-label="作品方向">
+          <button class="wt-tab active" data-dir="product" role="tab" aria-selected="true">产品内容运营</button>
+          <button class="wt-tab" data-dir="culture" role="tab" aria-selected="false">组织文化 · 品牌内宣</button>
+        </div>
+
+        <!-- 方向一：产品内容运营（B+C 融合） -->
+        <div class="works-panel" data-panel="product">
+          <div class="filter-row" role="tablist" aria-label="B/C 端筛选">
+            <button class="fchip active" data-b="all">全部</button>
+            <button class="fchip" data-b="B">B 端 · 产品营销</button>
+            <button class="fchip" data-b="C">C 端 · 用户传播</button>
+          </div>
+          <div id="productGroups"></div>
+        </div>
+
+        <!-- 方向二：组织文化 · 品牌内宣 -->
+        <div class="works-panel" data-panel="culture" hidden>
+          <div id="cultureGroups"></div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="sec reveal" id="education">
+        <span class="sec-label">EDUCATION</span>
+        <div class="exp-list">
+          <article class="edu-card exp-card">
+            <div class="exp-head">
+              <div class="exp-logo">齐</div>
+              <div class="exp-main">
+                <div class="exp-company">齐齐哈尔大学</div>
+                <div class="exp-role">广播电视学 · 本科（全日制）· 文学与历史文化学院（新闻传播学院）</div>
+              </div>
+              <div class="exp-time">2016.08 – 2020.06</div>
+              <div class="exp-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+            </div>
+            <div class="exp-panel"><div class="exp-panel-inner">
+              <ul class="exp-bullets">
+                <li>综合奖学金（2018–2019 学年）。</li>
+                <li>学生会优秀干部（2017–2018 学年）。</li>
+              </ul>
+            </div></div>
+          </article>
+
+          <article class="edu-card exp-card">
+            <div class="exp-head">
+              <div class="exp-logo">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+              </div>
+              <div class="exp-main">
+                <div class="exp-company">英语 CET-4</div>
+                <div class="exp-role">语言能力 · 中英文课件开发与中英多语言本地化协作</div>
+              </div>
+              <div class="exp-time">证书</div>
+              <div class="exp-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+            </div>
+            <div class="exp-panel"><div class="exp-panel-inner">
+              <ul class="exp-bullets">
+                <li>大学英语四级（CET-4）；工作中承担中英文培训课件开发，并参与中英多语言本地化项目。</li>
+              </ul>
+            </div></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- RECOGNITION -->
+      <section class="sec reveal" id="recognition">
+        <span class="sec-label">RECOGNITION</span>
+        <div class="rec-grid">
+          <div class="rec-col">
+            <div class="rec-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg></div>
+            <div class="rec-title">综合奖学金</div>
+            <div class="rec-sub">2018–2019 学年</div>
+          </div>
+          <div class="rec-col">
+            <div class="rec-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <div class="rec-title">学生会优秀干部</div>
+            <div class="rec-sub">2017–2018 学年</div>
+          </div>
+          <div class="rec-col">
+            <div class="rec-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0V9"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></svg></div>
+            <div class="rec-title">10+ 篇央级媒体刊发</div>
+            <div class="rec-sub">《人民邮电》等</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LINKS -->
+      <section class="sec reveal" id="links">
+        <span class="sec-label">LINKS</span>
+        <div class="links-grid">
+          <a class="link-card" href="mailto:liujiahua221@163.com">
+            <span class="lc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            发送邮件
+            <span class="lc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+          <a class="link-card" href="tel:19520165695">
+            <span class="lc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            电话沟通
+            <span class="lc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+          <a class="link-card" href="assets/IxxXb2ilooYMxQxTJsMcEn3Gnbd.pdf" download="刘佳华简历-12.11.pdf">
+            <span class="lc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+            下载简历 PDF
+            <span class="lc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+          <button class="link-card" id="wechatBtn2" type="button">
+            <span class="lc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+            微信沟通
+            <span class="lc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- CONTACT 已按反馈移除：联系入口统一为名片卡 HIRE ME（邮件）与微信弹层 -->
+
+      <footer class="footer">
+        <span>© 2026 刘佳华 · 内容运营作品集</span>
+        <span>北京 · Beijing · 内容运营 / 品牌内宣 / B 端产品内容</span>
+      </footer>
+    </div>
+
+    <!-- ========== 作品详情视图（hash 路由） ========== -->
+    <div id="detailView" hidden>
+      <div class="detail-top">
+        <a class="back-btn" id="backBtn" href="#/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Back to home
+        </a>
+        <a class="live-btn" id="liveBtn" href="#" target="_blank" rel="noopener" hidden>
+          View live
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+
+      <h2 class="detail-title" id="dTitle"></h2>
+      <p class="detail-sub" id="dSub"></p>
+
+      <div class="detail-meta" id="dMeta"></div>
+
+      <div class="placeholder-note" id="dPlaceholderNote">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <span>本页为<strong style="color:var(--ink)">结构占位预览</strong>：封面、画廊、数据与外链均为占位内容。你把对应作品素材发我后，会替换为真实封面、项目背景、数据与在线链接；没有外链的作品可只放截图与文案。</span>
+      </div>
+
+      <div class="detail-notice" id="dNotice" hidden></div>
+
+      <div class="detail-block" id="dStoryBlock">
+        <span class="sec-label">STORY</span>
+        <div class="story" id="dStory"></div>
+      </div>
+
+      <div class="detail-block" id="dMetricsBlock">
+        <span class="sec-label">OUTCOME</span>
+        <div class="detail-metrics" id="dMetrics"></div>
+      </div>
+
+      <div class="detail-block" id="dVideoBlock" hidden>
+        <span class="sec-label">VIDEO</span>
+        <div class="case-gallery" id="dVideos"></div>
+      </div>
+
+      <div class="detail-block" id="dArticleBlock" hidden>
+        <span class="sec-label">ARTICLES</span>
+        <div class="article-list" id="dArticles"></div>
+      </div>
+
+      <div class="detail-block" id="dGalleryBlock">
+        <span class="sec-label">GALLERY</span>
+        <div class="gallery" id="dGallery"></div>
+      </div>
+
+      <div class="detail-block">
+        <span class="sec-label">NEXT PROJECT</span>
+        <a class="next-card" id="dNext" href="#/"></a>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- ===== 右下控件胶囊 ===== -->
+<div class="control-pill">
+  <button data-action="sound" aria-label="声音开关" title="声音">
+    <svg class="ic-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+    <svg class="ic-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" hidden><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+  </button>
+  <span class="cp-sep"></span>
+  <button data-action="theme" aria-label="切换主题" title="主题">
+    <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+  </button>
+</div>
+
+<!-- 微信弹层 -->
+<div class="pop" id="wechatPop">
+  <b>微信沟通</b>
+  <span class="wx-copy" id="wxCopy" title="点击复制微信号">微信号 19520165695 · 点击复制</span>
+</div>
+
+<script>
+/* ============================================================
+   数据：技能 / 工具 / 作品（作品为结构占位，文案基于简历事实）
+   ============================================================ */
+const ICONS = {
+  pen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path class="ico-draw" pathLength="1" d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
+  image:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle class="ico-pulse" cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg>',
+  video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path class="ico-play" d="M10.5 14.3v3.4l3.5-1.7z"/></svg>',
+  code:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line class="ico-blink" x1="14" y1="4" x2="10" y2="20"/></svg>',
+  lang:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><g class="ico-a"><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></g></svg>',
+  shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline class="ico-blink" points="9 12 11 14 15 10"/></svg>'
+};
+
+const SKILLS = [
+  {name:'内容策划与撰稿', pct:92, icon:'pen'},
+  {name:'海报 / 长图设计', pct:88, icon:'image'},
+  {name:'视频全链路制作', pct:82, icon:'video'},
+  {name:'HTML 邮件与页面', pct:78, icon:'code'},
+  {name:'多语言本地化', pct:76, icon:'lang'},
+  {name:'审核合规与流程', pct:86, icon:'shield'}
+];
+
+const TECH = [
+  {name:'Figma', src:'assets/ZVFibZrCmoTHEuxQsiCc3jernFf.svg'},
+  {name:'Canva', src:'assets/J68wbeaf5ohgPHxnBGdcJI7gnXf.svg'},
+  {name:'Photoshop', src:'assets/NW6TbxZK5o9E3pxzFMscBdLhnkb.svg'},
+  {name:'Illustrator', src:'assets/E2bKbdhi5ocLYXxDJHvcJ0AhnMa.svg'},
+  {name:'剪映 CapCut', src:'assets/BMzcbiiREobOejxvrgDcuRVjnJt.svg', invert:true},
+  {name:'SharePoint', src:'assets/QvddbLMaooj3R8xbDm7cKDYPnTd.svg'},
+  {name:'Outlook', src:'assets/N4lnb1Z7do57qnxURnZcHjaqnSb.svg'},
+  {name:'VS Code', src:'assets/AI7ObBi5IoMtOtxVn0ZcyFxQnUe.svg'},
+  {name:'秀米', src:'assets/A8Q2bD6CJo7llcxXDdkcu0t0nBh.png'},
+  {name:'微信公众号', src:'assets/AepGbzjumo6olDx1M4ac8sBRnwb.svg'}
+];
+
+const COVERS = ['assets/QIGgbr90VouUs9xBieWcms4Fnah.jpg','assets/NSTnbBTBToEEC5xaDfzcNkoAnpd.jpg','assets/A12lb5sZDo79zMxjitScfC0cnAe.jpg','assets/KTW2bhWo6oDbDHx9dUzchx6gnqc.jpg'];
+
+/* dir: product=产品内容运营（B+C 融合） / culture=组织文化·品牌内宣 */
+const PROJECTS = [
+  /* ---------- 产品内容运营 · B 端 ---------- */
+  {id:'p-myai-poster', dir:'product', b:'B', group:'宣传海报 · Banner',
+   title:'产品宣传海报', desc:'配合业务线迭代与活动节奏，制作产品宣发海报、Banner 与功能长图等多形态视觉物料。',
+   tags:['海报','产品更新','B端'], briefOnly:true, hideMetrics:true, cover:'assets/CvuZbD8FioWE2pxhcFocFcytnvh.jpg', hero:'assets/Cw1nbpecxoJrcox92oic5wl9nGg.jpg', year:'2026', role:'策划 · 文案 · 设计', client:'联想 MyAI 团队', tools:'Canva · 长图排版',
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>产品持续迭代，每次版本更新与运营活动都需要面向内部员工与社群的宣发物料，把核心亮点讲清楚并引导体验；我负责海报、Banner 与功能长图等视觉物料的策划、文案与设计。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>围绕“员工超级智能体 MyAI V1.14 全新上线”统一主视觉，输出 16:9 主海报、2400×450 超宽 Banner 与竖版功能长图等多形态物料；文案提炼三项核心升级与“立即体验”行动入口，视觉沿用联想品牌红与科技蓝紫渐变、搭配真实产品界面截图，让海报、Banner、长图在同一套视觉体系下延展。</p>
+     <h4>Outcome · 落地范围</h4>
+     <p>物料用于内部宣传、社群与邮件头图等场景；团队累计沉淀 10+ 套整合营销物料，覆盖海报、Banner、长图与 HTML 页面。</p>`,
+   gallery:[
+     {src:'assets/Em5JbQe1loDJKuxzrZPcJipZnbb.png', cap:'中文功能长图：逐项展开会议、HR 与文档处理等核心能力、使用路径及多端入口'},
+     {src:'assets/XOrnbXtvIoHoCNxn9oBc1ksXnzR.jpg', cap:'英文版功能长图，面向英文用户'},
+     {src:'assets/Uz3pbkAYDoXJ88x5UjocLJJLnpe.png', cap:'英文技能介绍长图：从主题或已有资料生成品牌风格演示文稿，含模板、原生图表与导出校验'},
+     {src:'assets/EicXb5GYWoe2uxxx1qkcMBvhn3c.jpg', cap:'配套活动长图（英文）：活动规则、周期与奖励说明'},
+     {src:'assets/XCeUbvSfuo6m5HxT0O4c0J9nn0f.jpg', cap:'英文宣传长图：以多个业务场景的 AI 落地故事呈现产品价值'}
+   ],
+   metrics:[{n:'3',l:'项核心功能升级'},{n:'10+',l:'套整合营销物料（团队累计）'}]},
+  {id:'p-banner', dir:'product', b:'B', group:'宣传海报 · Banner',
+   title:'产品宣传 Banner', desc:'横版 Banner 矩阵，覆盖产品功能、活动招募、校园招聘与功能导览，中英文双语，适配门户、邮件与社群头图。',
+   tags:['Banner','中英双语','横版物料'], briefOnly:true, hideMetrics:true, cover:'assets/PLEWb2rj8oJ1lZxfX2hcPBeinnb.jpg', hero:'assets/IUpbbPwaUocqk3x7GKic6VbCnmh.jpg', year:'2026', role:'策划 · 文案 · 设计', client:'联想 MyAI 团队', tools:'Figma · Canva',
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>除版本主海报外，MyAI 各功能与活动需要大量横版 Banner，作为门户、邮件、社群与活动页头图；物料要在有限画幅内快速传达一个卖点并引导点击。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>按场景拆分选题：产品功能（MyAI for Teams Meeting 已就位、MyAI inside Teams）、活动招募（MyAI Powerup Challenge、Teams Meeting Beta）、校园招聘（2027 校招内推文案一键生成）与功能导览（Click me — know all features in one go）。统一蓝紫科技风与 3D 人物、产品界面元素，中文与英文双语并行，适配 1568×576 与超宽幅等多种尺寸。</p>
+     <h4>Outcome · 落地范围</h4>
+     <p>形成覆盖产品更新、活动招募、校园招聘与功能导览的 Banner 矩阵，可按渠道快速复用。</p>`,
+   gallery:[
+     {src:'assets/XXRibiRjbojr7kx8D1Ic8xggnmt.jpg', cap:'超宽横版 Banner，适用于门户与邮件头图'},
+     {src:'assets/HpYlbLZPjozwX6xldauc9ZA7nXv.jpg', cap:'校园招聘场景：校招内推文案一键生成'},
+     {src:'assets/TsXmbw8mwoon8hxWjLUcSBD6nxd.jpg', cap:'活动招募（英文）：面向用户的挑战活动招募横幅'},
+     {src:'assets/CrgobPBn4oZuakxgfdncWC3jnRg.jpg', cap:'功能导览（英文）：一图看懂全部功能'},
+     {src:'assets/J1OBbwUFcoiXhVxWsRncmX2enYf.jpg', cap:'办公软件内嵌场景（英文）：在协作工具中快速唤起'}
+   ],
+   metrics:[{n:'中 / 英',l:'双语物料'},{n:'多场景',l:'更新 · 招募 · 导览 · 招聘'}]},
+  {id:'p-html-email', dir:'product', b:'B', group:'邮件 · HTML 页面 · 手册',
+   title:'AI 产品 HTML 营销邮件', desc:'产品技能系列 HTML 宣传页 / 邮件：以自包含 HTML 呈现功能亮点、使用步骤与行动入口，兼容邮件与浏览器。',
+   tags:['HTML邮件','Skill Spotlight','B端'], briefOnly:true, hideMetrics:true, cover:'assets/AdLnbdGz8oeLOSxqZI0cKyRfn2d.jpg', hero:'assets/OXJcb5CL2orLzbxAsWIck0YenHf.jpg', year:'2026', role:'策划 · 文案 · HTML', client:'联想 MyAI 团队', tools:'HTML · CSS · Outlook · Figma',
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>产品能力持续上新，需要把“能做什么、怎么用”做成可直接转发的 HTML 宣传页 / 邮件，替代静态 PPT，让读者在浏览器或邮件里直接浏览并点击跳转。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>独立完成 Skill Spotlight 系列的内容策划、文案与 HTML 排版：Edition 01《Polished HTML with Two Skills》介绍 /lenovo-web-design 与 /editable-html-builder 两个技能；Edition 02《Extract. Convert. Get More Done.》介绍 OCR 识别与 Pandoc 文档转换；另有《Put Routine Work on Autopilot with MyAI 2.0》自动化专题。页面采用内联 CSS、无外部依赖的自包含结构，包含痛点引入、功能亮点、数据指标、使用步骤与行动入口，兼顾邮件客户端与浏览器渲染。</p>
+     <h4>Outcome · 落地范围</h4>
+     <p>形成可复用的 Skill Spotlight 模板与 10+ 套整合营销物料（含邮件、HTML 页面、海报与长图）。</p>`,
+   gallery:[
+     {src:'assets/Sextb4uDhonr8JxBaj0cJgmKnrh.jpg', cap:'系列首期：HTML 排版与两个实用技能介绍'},
+     {src:'assets/NmbybDRKQoIpiqxtv42cEA6Gnve.jpg', cap:'系列第二期：文档识别与格式转换主题'},
+     {src:'assets/CAAKbXehqo7bYzxvt69c2hXRnhb.jpg', cap:'自动化专题：把日常重复工作交给 AI 自动处理'}
+   ],
+   metrics:[{n:'10+',l:'套整合营销物料（团队累计）'},{n:'3',l:'个 Skill Spotlight 成品（本批）'}]},
+  {id:'p-user-manual', dir:'product', b:'B', group:'邮件 · HTML 页面 · 手册',
+   title:'AI Builder 用户手册', desc:'主导 AI Builder 用户手册从 0 到 1：内容规划、撰稿、配图与内嵌教学视频，输出可在线浏览的 HTML 手册与案例集。',
+   tags:['用户手册','HTML','内嵌视频'], briefOnly:true, hideMetrics:true, cover:'assets/KJlZbe8JCo82YZx03DZcHPs4nCf.jpg', hero:'assets/H72Ib15AgojGnKxTpvtcYZ8Jnzf.jpg', year:'2026', role:'统筹 · 撰稿 · 配图', client:'联想 AI Builder 团队', tools:'HTML · Figma · 剪映',
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>AI Builder 是面向业务团队的智能体搭建平台，功能与概念较多，需要一套从“理解平台”到“创建、配置、复用 AI 能力”的用户手册，并配套案例集与视频导览，降低上手门槛。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>从 0 到 1 搭建手册信息架构，覆盖主页、使用手册、案例集、案例征集四大板块；撰写平台简介、能力说明与章节导航，设计并整理配图与产品界面截图，规划“15 分钟快速了解 AI Builder”视频导览，并沉淀案例集与场景化 FAQ（如“有业务痛点、不知道怎么用”）。手册以 HTML 页面交付，支持左侧章节目录、锚点跳转与多端浏览。</p>
+     <h4>Outcome · 落地范围</h4>
+     <p>完成手册从 0 到 1 的内容搭建与 HTML 交付，形成“手册 + 案例集 + 视频导览”的完整上手体系。</p>`,
+   gallery:[
+     {src:'assets/FH5ebBP6goAlhCxMCDtcfeFjnWf.jpg', cap:'手册主页：从理解平台到创建、配置与复用 AI 能力，含视频导览与核心模块'},
+     {src:'assets/RImmbf2jcoMQN1xADnlcjFFsnf2.jpg', cap:'「AI Builder 简介」章节：平台定位、能力与优势，左侧为章节目录'},
+     {src:'assets/JZiQbqZp2o4r54xsaPfcZBrdnDg.jpg', cap:'案例集首页：汇聚不同团队与业务场景的真实成功案例'},
+     {src:'assets/R90FbHbZqoGwGTxOtw2czZIUnFh.jpg', cap:'场景化 FAQ：按业务痛点引导选型，并说明需求描述方法与隐私安全'}
+   ],
+   metrics:[{n:'0→1',l:'用户手册搭建'},{n:'15min',l:'视频导览（首页）'}]},
+  {id:'p-product-video', dir:'product', b:'B', group:'视频 · 稿件 · 案例',
+   title:'AI 产品介绍 / 培训视频', desc:'独立完成十余条 AI 产品视频的脚本、配音到剪辑全链路；三支代表成片可直接播放。',
+   tags:['视频','脚本配音剪辑','B端'], briefOnly:true, hideMetrics:true, cover:'assets/B0rSb5pNoooDWMxs2JQcLExAn2e.jpg', hero:'assets/M3mrblEGUoEsOrxE7pTcRdCenae.jpg', year:'2026', role:'脚本 · 配音 · 剪辑', client:'联想 MyAI / AI Builder 团队', tools:'剪映 · 配音 · 字幕',
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>产品功能更新与培训需要视频化表达，把复杂的 Agent、自动化与技能概念讲清楚，并用于内部培训、产品介绍与活动传播。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>独立完成脚本、配音、剪辑、字幕与包装全链路，覆盖产品介绍、功能演示、场景案例与培训等类型。本批节选三支代表作品：AI Builder 场景片（约 1:43，发票处理等业务场景）、MyAI 2.0 产品片（约 1:09，含 Teams / Magellan 集成）、SkillHub 产品片（约 2:30，讲解 Skill 标准与案例库）。</p>
+     <h4>Outcome · 落地范围</h4>
+     <p>累计完成 10+ 条视频全链路制作。视频源文件较大且含内部出镜内容，本页以封面帧呈现，完整成片可在授权后提供。</p>`,
+   videos:[
+     {src:'assets/XSD5b911poFTAHxKUuPc0TXhnfd.mp4', poster:'assets/KTw4bu2NYoJILFxtJhtcrUGinpg.jpg', cap:'业务场景片（约 1:43）：真实业务流程与产品界面演示'},
+     {src:'assets/C78ybfVHtodFvVx6fGQc1sPEnkf.mp4', poster:'assets/WNEqby0CcoJnvnx8m0TcfrZQnVe.jpg', cap:'产品介绍片（约 1:09）：动画化呈现产品价值与集成能力'},
+     {src:'assets/W4kQb7AVPobB2mxwT1bcsp8znUc.mp4', poster:'assets/RxUUbLxdqojZ5SxpbgEcIuLYnRc.jpg', cap:'技能平台介绍片（约 2:30）：讲解技能标准与案例库'}
+   ],
+   gallery:[],
+   metrics:[{n:'10+',l:'条视频全链路（累计）'},{n:'3',l:'支代表作品（本批）'}]},
+  {id:'p-case-newsletter', dir:'product', b:'B', group:'视频 · 稿件 · 案例',
+   title:'标杆客户案例 & Newsletter', desc:'沉淀标杆客户案例集并参与撰稿、编排与中英本地化，覆盖多类业务流程提效场景。',
+   tags:['客户案例','案例集','中英本地化'], briefOnly:true, hideMetrics:true, cover:'assets/WFI2b1VsUooq9oxlwqnclYFqnIg.jpg', hero:'assets/PLagb3v7zoQDZOxtjMlcEOzFnyc.jpg', year:'2026', role:'撰稿 · 编排 · 本地化', client:'联想 AI Builder 团队', tools:'SharePoint · HTML · 文档编排',
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>产品在多个业务团队落地后，需要把真实场景与成效沉淀为可传播的标杆案例，并通过 Newsletter 与内部宣传页持续运营，帮助更多团队理解适用场景。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>参与案例集内容的撰稿、编排与中英本地化，按“业务背景 — 痛点 — 方案 — 技术栈 — 成效”结构整理案例。代表案例：①发票处理自动化，单据处理时间从 10 分钟缩短至 3 分钟（Dallan Sales-Ops Team，Workflow Agent / Automation / PDF 文档处理 / MCP Server）；②整合多产品数据、实现销售 Datasheet 自动生成，减少超 50% 人工工作量（Sales Ops / EMEA Retail Biz + DT，AI Agent / Automation / Skills / API 集成 / Excel 自动化）；③自动推荐匹配 Lenovo 硬件产品方案，选型时间从 1 小时缩短至分钟级（Dallan Japan ISSR Team，Skills / Document Understanding / OCR / Web 与 SharePoint 检索 / Agent）；④上传销售单扫描件、自动完成数据核对与汇总（WW-AP Incentive team，PaddleOCR MCP / Document Understanding / 批量处理 / 规则校验 / Excel 生成）。</p>
+     <h4>Outcome · 落地范围</h4>
+     <p>形成可复用的案例集结构与中英文素材，配合 Newsletter 与 SharePoint 宣传页做内容资产沉淀。</p>`,
+   gallery:[
+     {src:'assets/KlmzbdWjUo4sF2x7kgjcRdnKndh.jpg', cap:'案例一：单据处理自动化，处理时长显著缩短'},
+     {src:'assets/WhDKb6WiYoxRpYx5Y3AcL6R4nVg.jpg', cap:'案例二：销售报表自动生成，显著减少人工工作量'},
+     {src:'assets/Uh4DbLdhuorqqWxrTglcXduwnbc.jpg', cap:'案例三：硬件方案智能选型，选型时间大幅缩短'},
+     {src:'assets/FV2xbN7Vbo91xixwvqucIsZPnff.jpg', cap:'案例四：销售单据扫描件自动核对与汇总'},
+     {src:'assets/XCeUbvSfuo6m5HxT0O4c0J9nn0f.jpg', cap:'英文价值长图：多团队 AI 落地成功故事'}
+   ],
+   metrics:[{n:'4',l:'个标杆案例（本批）'},{n:'3min',l:'发票处理（原 10min）'},{n:'50%+',l:'Datasheet 人工减少'}]},
+  /* ---------- 产品内容运营 · C 端 ---------- */
+  {id:'c-sim-long', dir:'product', b:'C', group:'新媒体 · 视觉 · 活动全案',
+   title:'超级 SIM 卡 · 公众号运营与视觉物料', desc:'联通在线超级 SIM 卡新媒体运营，负责公众号内容创作、海报与方案物料，推动粉丝增长 16,000+。',
+   tags:['C端','公众号运营','视觉物料'], briefOnly:true, cover:'assets/PPAKb77f3oqczLxJ1TlckYVWnKg.png', year:'2022.01–2023.03', role:'新媒体运营 · 内容策划 · 活动支持', client:'联通在线 · 超级 SIM 卡', tools:'公众号 · Canva · PPT',
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>在联通在线信息科技有限公司担任超级 SIM 卡公众号新媒体运营（2022.01–2023.03），围绕产品上新节奏与品牌传播需求，负责公众号内容创作运营、视觉物料与线下活动支持。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>深度挖掘业务现状、竞品分析与市场热点，紧密贴合产品上新节奏，持续产出高质量原创内容，并通过粉丝互动与社群运营提升活跃度；持续关注通信与 SIM 卡行业动态，灵活调整营销策略、优化内容策略以匹配用户偏好变化。视觉侧产出节日海报、产品科普长图，以及校园场景、商业合作方案 PPT；参与展会、产品发布会等大型活动的策划与筹备，执行中高效调配资源。</p>
+     <h4>Outcome · 落地成果</h4>
+     <p>成功推动公众号粉丝增长超过 16,000+；活动结束后负责信息收集、数据分析与总结报告撰写，量化评估活动成效。本页节选公众号推文封面、宣传海报、校园场景落地方案与商业合作方案。</p>`,
+   gallery:[
+     {group:'公众号推文', cls:'g-wxgrid', imgCls:'wx-img'},
+     {src:'assets/W93ibukk1o0yrMxnbFxcC3BWndd.png', cap:'5G 新通信主题推文：今天，来点不一样的！', link:'https://mp.weixin.qq.com/s/lroT-jAI4-lmK4GodEnf-Q'},
+     {src:'assets/FrtHbMsnToYrF3xGl2ScP5GEntf.png', cap:'重磅消息！联通认证即将亮相，打造大安全“守门人”产品！'},
+     {src:'assets/U0UqbPinRoHVNSxRE3ucVMw1nQK.png', cap:'超级 SIM 卡如何助力建设“千兆城市”？'},
+     {src:'assets/SMAMbUi5noNwLHx6Vkic8FwYnVg.jpg', cap:'5G 数智生活卡，爸妈的“贴心小助手”！'},
+     {src:'assets/RpwsbGT3ToIqO8x1b01ct63Bnah.jpg', cap:'@西安市民，5G 超级出行卡来啦！SIM 卡 = 交通卡！'},
+     {src:'assets/Xbqcb1SBsolC56xbcGqcoEYSnwh.png', cap:'电子营业执照、免证银行开户、刷脸办电……电子证照如何助力营商环境优化？'},
+    {group:'海报 · 流程长图', cls:'g-mix'},
+     {src:'assets/KMo3bp1yColLPPxbzDrctVEMnTh.jpg', ar:0.4606},
+     {src:'assets/JHi3b0338o6MkrxyH1icakZOnoh.png', ar:0.1425},
+     {src:'assets/IjTHbQ5PhogpqdxAnblcXJovnOc.png', ar:0.4606},
+     {src:'assets/DqbEbIRtBolI3bxqV30cumkmn3c.png', ar:0.4606},
+     {src:'assets/Mq7Ob0fzhoZ9GWx3nrEcBdjbnsW.png', ar:0.1367},
+     {src:'assets/NDl5blCkxo0pLixhxNzc8m0jn3e.png', ar:0.7383},
+     {src:'assets/QSX1b1j40o3OVLxBGJAcqXkmnFd.png', ar:0.8541},
+     {src:'assets/DoSbbIK39ohBYHxxq0EchwAQnQf.png', ar:0.5643},
+     {group:'5G 数智生活卡校园场景落地方案（节选）', layout:'stack', note:'以下为校园场景落地方案的部分页面节选，仅作展示，非完整方案。'},
+     {src:'assets/DlLcbLr2goGjjLxmxh3ct1N8nKZ.png', cap:'校园场景方案 · 打造校园专属 SIM 卡：基础资费 + 可选权益的校园卡套餐'},
+     {src:'assets/UdjBbN6gwoXK6WxzMRyci1P6nhp.png', cap:'校园场景方案 · 用户使用流程：智慧芯校园主视觉与办理—开通—充值—查询全流程'},
+     {src:'assets/PO8gbb843oUxDaxTLZvcCSqxn4g.png', cap:'校园场景方案 · 业务流程：开通'},
+     {src:'assets/XtMQbNpEAo0tahxmn9ucaz3AnZd.png', cap:'校园场景方案 · 业务流程：充值'},
+     {src:'assets/NbxNbW60To8wAzxsjV0cW0sgnwg.png', cap:'校园场景方案 · 业务流程：查询'},
+     {src:'assets/ZZ7ubTHfHoM5VmxWqXlcXVbDnTL.png', cap:'校园场景方案 · 省分发展建议：结合 SIM 交通卡、SIM 认证等多种产品拓展校园市场'},
+     {group:'联通超级 SIM 卡商业合作方案（节选）', layout:'stack', note:'以下为商业合作介绍的部分页面节选，仅作展示，非完整方案。'},
+     {src:'assets/FKUcbBq8RoLknox7dPkcKB2Nn82.png', cap:'商业合作方案 · 安全能力纳入国家基础设施，构建数字身份安全底座'},
+     {src:'assets/JFofbJOFTozoQdxyUlQco5tknBg.png', cap:'商业合作方案 · 一卡承载多卡，赋能交通、校园、门禁等行业场景'},
+     {src:'assets/PU0Yb9RXFoiz7Ixzk0Ac8uKdngd.png', cap:'商业合作方案 · 兼容整合 25 种以上民生卡证与行业应用'},
+     {src:'assets/R2THbjYC8oqp9oxzZ7YccCcInye.png', cap:'商业合作方案 · 围绕“大应用 + 大安全”两大战略的产品体系'},
+     {src:'assets/QjLfb1UVEoxSmIxjGatcU80pnvg.png', cap:'商业合作方案 · 省分推广案例：江苏超燃卡校园与交通场景落地'},
+     {src:'assets/D3zRbGXUborGCsx80jScxP5snvd.png', cap:'商业合作方案 · 已接入的行业合作伙伴生态'}
+   ],
+   metrics:[{n:'16000+',l:'公众号粉丝增长'}]},
+  {id:'c-h5-training', dir:'product', b:'C', group:'新媒体 · 视觉 · 活动全案',
+   title:'融耀合伙人 · 大众汽车金融活动全案', desc:'广告公司 · 客户执行，主导大众汽车金融“融耀合伙人”经销商培训全案：独立完成 H5 策划与 12 篇原创图文，支撑全国 8 城培训会，客户 KPI 完成率达 130%。',
+   tags:['C端','活动全案','H5'], cover:'assets/C3A0bm6rCoFvHTxNO3tcPsSWnCh.png', year:'2021.06–2021.11', role:'广告公司 · 客户执行', client:'大众汽车金融', tools:'H5 · 图文排版 · 海报 · PPT', briefOnly:true,
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>广告公司 · 客户执行，主导大众汽车金融“融耀合伙人”经销商培训项目全流程（2021.06–2021.11），充分利用部门资源独立输出创意方案。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>制定《传播排期表》并跟进日清，确保活动 10 余项关键节点 100% 准时交付；独立完成活动 H5 全流程策划，配合活动节奏输出 12 篇原创图文，保障线上宣传与线下培训落地；搭建舆情预警“红黄蓝”三级响应机制，针对金融合规、服务投诉、政策误读三类高风险场景制定应急预案。</p>
+     <h4>Outcome · 落地成果</h4>
+     <p>全国 8 城培训会 0 事故完成，助力客户 KPI 完成率达 130%；客诉处理时效从 48 小时压缩至 6 小时内。本页节选服务号推文、活动海报与指导手册 / H5 / 抖音挑战方案。</p>`,
+   gallery:[
+     {group:'大众汽车金融服务号推文', layout:'stack'},
+     {src:'assets/QCJ6byR9Ao7vbSxiI3Xcr0Tmnhb.png', cap:'朋友找你借车怎么办？一招搞定！', link:'https://mp.weixin.qq.com/s/MlCJyJ30iVqNpi-xyOMmpw'},
+     {src:'assets/HXVLbFkXuotbZRxM2eNcHCkenHh.png', cap:'最强挑战赛！无畏无惧，乘风破浪！', link:'https://open.work.weixin.qq.com/wwopen/mpnews?mixuin=7CwJBwAABwCJ9yUmAAAUAA&mfid=WW0329-8nF3mQAABwAS4UOuMic4zwHl9uh5a&idx=0&sn=2ca644b086b3092e94e9169435cd697c'},
+     {src:'assets/KZVDby2QUobcYFxk6fWcN6DFnKd.png', cap:'宠粉，我们是认真的！', link:'https://mp.weixin.qq.com/s/CPz09VDMAC3a1czizsPKMw'},
+     {src:'assets/F6h2bLABdokdcQxlNetc5pu2nSe.png', cap:'为了更好的出发 | 融情中秋，众享团圆', link:'https://mp.weixin.qq.com/s/4EosPUlG6VDk1qzgtBgE2g'},
+     {src:'assets/LhXMbL4cOoMsQLxeR87cQac0n8b.png', cap:'传承经典 | 豪华品牌 Horch 的传奇故事', link:'https://mp.weixin.qq.com/s/XZX_5AdK-v1gsl-0iAxx_A'},
+     {src:'assets/C3A0bm6rCoFvHTxNO3tcPsSWnCh.png', cap:'“融耀合伙人”拼团购车活动来袭！这波好礼千万别错过！', link:'https://mp.weixin.qq.com/s/d8kD99gYxrU86Nv06Mhdew'},
+     {group:'活动海报', cls:'g-poster3'},
+     {src:'assets/SSRzbLR2IoafNjx4JLBc2fuFnQc.png'},
+     {src:'assets/JJDlbVvPTo3alExUWBwcjR5bnrf.png'},
+     {src:'assets/KXxhblDWMohcGDx4SDzcodQwndh.png'},
+     {group:'活动长图', layout:'stack'},
+     {src:'assets/YyTtbb1rFoA4NUxkqvvcyW7Fnlg.png', cap:'“2021 融耀突围”活动长图（竖版，点击图片可放大查看）'},
+     {group:'指导手册 · H5 · 抖音挑战', layout:'stack'},
+     {src:'assets/JPjQbyOvwogplfxhwrfcUQE2nTd.png', cap:'指导手册 · “融耀合伙人计划”整体活动流程规划'},
+     {src:'assets/L5MwbdwP4ooZ3KxveCKc24SXntv.png', cap:'指导手册 · 活动背景与 KOS 内容营销案例参考'},
+     {src:'assets/X4MMbVN8PorePhxWZURcl30ynu1.png', cap:'指导手册 · 活动核心与活动目标'},
+     {src:'assets/E4JnbZ5lYopVC7xoVrfcMQoDn3M.png', cap:'指导手册 · 活动介绍：双渠道与客户通道'},
+     {src:'assets/L5ssbF9DRoJCUmxWJHdcbAPDnNx.png', cap:'指导手册 · 贯穿活动全周期的融耀合伙人 H5'},
+     {src:'assets/T3iObav1coCQbBxQQS3cr0OtnMc.png', cap:'指导手册 · 抖音挑战赛方向建议'}
+   ],
+   metrics:[{n:'8',l:'城线下培训会（0 事故）'},{n:'12',l:'篇原创图文'},{n:'130%',l:'客户 KPI 完成率'}]},
+  {id:'c-bmbs-plan', dir:'product', b:'C', group:'新媒体 · 视觉 · 活动全案',
+   title:'某豪华汽车品牌 · Y2023 数字营销规划（竞标方案）', desc:'广告公司 · 客户执行，为某豪华汽车品牌参与竞标的数字营销规划方案：覆盖微信、微博、知乎、小红书、B 站、抖音六大平台的用户洞察与内容策略。',
+   tags:['C端','竞标方案','数字营销'], cover:'assets/OERSbfH3PouJrsxNMUfcccBrnnc.png', role:'广告公司 · 客户执行', client:'某豪华汽车品牌', tools:'策略规划 · 平台分析 · PPT', hideMetrics:true, briefOnly:true,
+   story:`
+     <h4>The brief · 项目背景</h4>
+     <p>广告公司 · 客户执行，参与某豪华汽车品牌 Y2023 数字营销规划的竞标方案制作。方案围绕微信、微博、知乎、小红书、B 站、抖音六大平台，梳理各平台用户画像、内容生态与营销打法，形成差异化的平台策略。</p>
+     <h4>The approach · 我的动作</h4>
+     <p>逐平台拆解用户规模、年龄结构、内容偏好与平台内容生态：微信以全域运营生态盘活用户，微博以粉丝经济助力跨圈层互动，知乎以智库能量助力品牌口碑营销，小红书以创作者与高价值内容构建 B2K2C 模式，B 站以账号独特价值与“干货”内容连接 Z 世代，抖音以内容触点打通全链路运营通路；并据此设计各平台的内容方向、创作者合作与转化路径。</p>
+     <h4>Outcome · 交付形式</h4>
+     <p>方案以竞标提案形式交付，呈现六大平台的用户洞察、内容生态分析与差异化营销策略。</p>`,
+   gallery:[
+     {group:'平台策略详解（节选）', layout:'stack', note:'以下为六大平台策略页的部分页面节选，仅作展示，非完整方案。'},
+     {src:'assets/UkFgbDwKrogFFaxQkq1cZ2btnsg.png', cap:'微信：以全域运营生态盘活用户，联动视频号、公众号、小程序完成认知—沉淀—转化'},
+     {src:'assets/PBKEbTrc1ocsL5xOt68cchEpn1d.png', cap:'微博：粉丝经济思维助力跨圈层互动营销，以明星达人为核心的广场式内容平台'},
+     {src:'assets/TcPtbFqJjozLV1x1mjccCLGVnGf.png', cap:'小红书：以创作者为媒、高价值内容为载体，构建 B2K2C 模式'},
+     {src:'assets/HKtwbY4mco9w3BxeeXLcYRxAnze.png', cap:'B 站：发掘账号独特用户价值，通过“干货”与 Z 世代深入互动'},
+     {src:'assets/AA84b9PrnoL4HdxgA8Gc7z1Qn3g.png', cap:'抖音：每一个内容触点均打通全链路运营通路，实现用户对品牌的即时了解与高效转化'},
+     {src:'assets/JVyxbknFHo9KGYxOIHmcIumknBb.png', cap:'知乎：智库能量助力品牌口碑营销，汽车社会化口碑凸显，兴趣用户由垂直向社交平台聚集'}
+   ]},
+
+  /* ---------- 组织文化 · 品牌内宣 ---------- */
+  {id:'c-poster-wall', dir:'culture', group:'内宣海报 · 品牌视频',
+   title:'内宣海报精选', desc:'中国移动《移周刊》内宣海报合集：一线人物与战略品牌海报交错呈现，涵盖装维服务、客户故事、新年值守、公益行动，以及新质生产力、数智基建、乡村振兴、科技产品与教科书创意等主题。',
+   tags:['内宣海报','人物 · 品牌','精选'], cover:'assets/FByMbGwjaotxTtxOVr0chnaQnqh.jpg', year:'2023–2025', role:'策划 · 设计 · 审核 · 上架', client:'中国移动《移周刊》', tools:'Figma · PS · Canva · 审核流程',
+   hideMetrics:true,
+   story:`
+       <h4>The brief · 项目背景</h4>
+       <p>中国移动《移周刊》内宣海报，涵盖一线人物与先进典型宣传、战略宣贯与品牌建设两大方向，用于内刊与内部社群传播。人物海报以真实员工与服务场景为主体，按栏目系列化产出，涵盖宽带装维、客户服务、新年值守、一线人物故事与公益活动等主题；品牌海报围绕新质生产力、数智基建、乡村振兴、科技产品、文旅保障与“教科书”创意系列等主题制作，并承担内容审核与上架管理。</p>`,
+   galleryNote:'部分精选作品 · 人物与品牌交错呈现',
+   gallery:[
+  {group:'', cls:'poster-wall'},
+{src:'assets/TH8mbvePiofXCQxNvR1cR9afnQd.jpg'},
+  {src:'assets/NfujbbGCLo3qwDx2sKtcOMicnIh.jpg'},
+  {src:'assets/M2Jobm5GLovZo6xjRyDcBM5JnTd.jpg'},
+  {src:'assets/Tx2Nb2WJ0oZ1GOx6kv2cAqxbnyg.jpg'},
+  {src:'assets/UGxcbINE8oWjJNxm9K1cTukZnSh.jpg'},
+  {src:'assets/LRkvbvNDQoaajexGnWRcstfxnCh.jpg'},
+  {src:'assets/Pl8sbXK2ZoVVCRxAxOjcOKpCnUb.jpg'},
+  {src:'assets/R3WQb6Ngmo1qZjxK8x4cywtmnvh.jpg'},
+  {src:'assets/Czdubk0W4oVzi5x1jbGcqgo2nae.jpg'},
+  {src:'assets/OK8ObrQAvouBlrxlTNZcDrfDnkh.jpg'},
+  {src:'assets/UXr5bv2htoEzFcx2FOmcaSFBnkf.jpg'},
+  {src:'assets/HfeebW4Hvoi0EoxH0qpc1rTlnng.jpg'},
+  {src:'assets/YT9qbI1NqoYI1hxyhMlcKoCDns8.jpg'},
+  {src:'assets/KVOSbeh9coN1VFxRFP2cNYPAnkc.jpg'},
+  {src:'assets/IAxFb49ckoOqlnxMQGGcls6Xngb.jpg'},
+  {src:'assets/UvPzbRSwVoDaCMx0rrvc1mGsnpe.jpg'},
+  {src:'assets/Oz5Kb10MrogNtoxOPYRcod7Mnsh.jpg'},
+  {src:'assets/O7QCbSBkiol7uUxzIkTcrJxXnah.jpg'},
+  {src:'assets/Lx3YbBItwoVMbqxSAbzc1z8dn6d.jpg'},
+  {src:'assets/MSGRbLMuqoWkrzx0QYZc31yJn2b.jpg'},
+  {src:'assets/VsQZbR8xRof51KxwCd6cxZn8nVd.jpg'},
+  {src:'assets/Gq2nb8cRwoQRvtxlsCWconiZnJc.jpg'},
+  {src:'assets/N2cSb0zrWoBFYMxOAZ2cpMAanFc.jpg'},
+  {src:'assets/TwEdbOR6Go2p9WxVjCIcMavZnL9.jpg'},
+  {src:'assets/Z2RebvPCXouJEDx7v2ncQpJhnaf.jpg'},
+  {src:'assets/YQzXbFaRJoIPBgxdzmMcMJCnnOa.jpg'},
+  {src:'assets/VSbnbIb03onE3PxTfg4ciDDpnrb.jpg'},
+  {src:'assets/MQjEbO8mWonr7bxfi7mckYilniS.jpg'},
+  {src:'assets/OnkEbWApJovEKaxaqoGckzGhnFe.jpg'},
+  {src:'assets/KMavbKFwgo2jMMxyFbGcWJVunsh.jpg'},
+  {src:'assets/WwirbiTd1otJ7exMcS4cdvqwnUf.jpg'},
+  {src:'assets/UofvbYJp1opeX3x95CdcyLmjn5e.jpg'},
+  {src:'assets/GuPrbWf1momIg2x95lOc6WXMnbd.jpg'},
+  {src:'assets/KAaobUJDSoCN4nxCdyhcXtZsnAh.jpg'},
+  {src:'assets/RyfRbDEN0oH6Qnxrnruc2sYMncc.jpg'},
+  {src:'assets/WPdYbTPn5oe4VOxDyvpcNgRpnXZ.jpg'},
+  {src:'assets/STBUbsbS3oSlZ9xzIO8c4YoGn2c.jpg'},
+],},
+  {id:'c-elevator-video', dir:'culture', group:'内宣海报 · 品牌视频',
+   title:'品牌形象宣传片', desc:'围绕新质生产力、5G 行业融合、心级服务与生态保护等主题的品牌宣传短片，可直接在线播放。',
+   tags:['品牌宣传','形象短片','视频精选'], cover:'assets/GqBub2qqHoVgP1xemlAcGzphnKe.jpg', year:'2023–2025', role:'策划 · 制作 · 审核', client:'中国移动《移周刊》', tools:'剪映 · 视频剪辑',
+   briefOnly:true, hideMetrics:true,
+   story:'<p>中国移动《移周刊》品牌宣传视频精选，围绕新质生产力、5G 与工业领域融合、心级服务、生态保护等主题，用影像呈现公司在技术创新、服务升级与社会责任方面的实践。</p><p>本页精选 4 支代表作品，可直接在线播放。</p>',
+   videos:[
+     {src:'assets/OzXibr3YdoG8oPxk7Efcvcjun7e.mp4', poster:'assets/UXWLbtqisow9iFxwsXQcPWJ3ns9.jpg', title:'新质生产力 焕新“生活力”', summary:'“空中出租车”、植保无人机……新质生产力正在解锁生活的无限可能，让人们享受到前所未有的便利与惊喜，来一场科技与未来的双向奔赴。'},
+     {src:'assets/NEzDb0QFbop8x7xH9FwcP3PDnOb.mp4', poster:'assets/AWCfbA0cbo3xOnxasjMclDPdnZc.jpg', title:'5年积淀 “明星产品”齐亮相', summary:'5G商用五年来，中国移动5G与工业领域深度融合，催生机器视觉、智能巡检、智慧天眼等一系列“明星产品”，为企业插上数智化腾飞的翅膀。'},
+     {src:'assets/TaQ9b3v2qogmdpx5d9OcSNrnnog.mp4', poster:'assets/WTnFbUPObo34ZmxM99tc0xFmn6f.jpg', title:'心级服务在一线', summary:'以网络为基础、以产品为核心、以触点为桥梁，中国移动持续深化服务内涵，让每一次沟通都成为温暖的传递、每一份需求都得到最贴心的回应，打造用爱连接的心级服务。'},
+     {src:'assets/I9FWbHogYo43TbxJyxqcjG3tnnd.mp4', poster:'assets/YQpHbZRknospx7xrwR0cxs4RnXd.jpg', title:'探秘“鸟儿的国际机场”', summary:'黄河三角洲国家自然保护区每年迁徙经过数百万只鸟类。中国移动依托新一代信息技术搭建黄河三角洲生态监测平台，在守护湿地生态的同时保护鸟类生物多样性，以数智化力量赋能“鸟儿的国际机场”。'}
+   ]},
+  {id:'c-review', dir:'culture', group:'图文稿件 · 综述 / 研发 / 一线',
+   title:'主题综述稿', desc:'聚焦公司主业，围绕新型建设、信息赋能、心级服务、乡村振兴、网络保障等典型案例，每周策划主题、收集素材撰写图文长稿。',
+   tags:['主题综述','行业观察','组稿策划'], cover:'assets/L6MOb0u2YosevFxbATVcZjzZnec.jpg', year:'2023–2025', role:'选题策划 · 素材收集 · 编辑审核', client:'中国移动《移周刊》', tools:'撰稿 · 排版',
+   briefOnly:true,
+   story:'<p>中国移动《移周刊》主题综述稿，聚焦公司主业，宣传新型建设、信息赋能、心级服务、乡村振兴、网络保障等方面的典型案例；根据前沿动态、行业热点并结合热议话题，每周策划相关主题内容，收集各单位素材，撰写图文长稿。</p><p>工作涵盖选题策划、素材收集、修改编辑与组稿审核。</p>',
+   hideMetrics:true,
+   articleNote:'部分精选稿件',
+   articles:[
+     {title:'5G赋能千行百业丨“数字桥梁”赓续文脉', summary:'从敦煌莫高窟、岳麓书院到潮州古城、武夷山朱熹园，依托5G、AR/VR、AI等技术赋能，传统文化深度融入百姓生活，新质生产力成为文化产业高质量发展的新引擎。', cover:'assets/SOOobKkYboL6lPxCAyYcRMzOn4d.jpg', link:'https://mp.weixin.qq.com/s/ChFq96sU4JJ_jKNnXo6HMg'},
+     {title:'从天边到身边 中国移动加速推进信息服务“空天地一体化”', summary:'随着天基、空基、海基、地基网络服务不断涌现，“空天地一体化”进程加速。中国移动加快建设高速泛在、天地一体、云网融合的智能化综合性数字信息基础设施，打通经济社会发展的信息“大动脉”。', cover:'assets/AyGObLJasoZMvQx5agkcnoV8nhh.jpg', link:'https://mp.weixin.qq.com/s/I-Nu2VW29Z5xJrdNEsnDXA'},
+     {title:'移动“电波”织锦绣', summary:'“五十六个星座五十六枝花”，民族团结是各族人民的生命线。中国移动以通信之力串联各民族情谊，为民族团结添砖加瓦，为经济增长绘就共同繁荣的美好画卷。', cover:'assets/GUJ9b4L6noG2CfxfRWUcveBAnmc.jpg', full:'assets/TuOcbhrb9ohcmaxXyPZcHChvnGe.jpg'},
+     {title:'5G发展的“移动经验”', summary:'生产车间里自动化机械运转，校园里学生远程共享优质教学，医院里远程会诊为病患带去希望——5G让这些场景成为常态，开启更高效、便捷、智能的新时代。', cover:'assets/GdmTbadgDoeypMxPgeLcouz2n2f.jpg', full:'assets/HBwHbASneojK5pxLAN3cwsJlnOb.jpg'}
+   ]},
+  {id:'c-tech-article', dir:'culture', group:'图文稿件 · 综述 / 研发 / 一线',
+   title:'技术研发 · 项目案例', desc:'以技术突破、服务升级、社会责任为脉络，深挖典型项目研发历程与落地实践，把技术语言转化为公众可感知的成就。',
+   tags:['技术研发','项目案例','深度稿'], cover:'assets/ZDHqbmHM6oMoubx34WecDi1vndf.jpg', year:'2023–2025', role:'选题策划 · 采访沟通 · 组稿审核', client:'中国移动《移周刊》', tools:'撰稿 · 排版',
+   briefOnly:true,
+   story:'<p>中国移动《移周刊》技术研发与项目案例稿，以“技术突破、服务升级、社会责任”为核心脉络，结合行业热点，深度挖掘典型项目的研发历程与落地实践，通过真实、鲜活的故事把技术语言转化为公众可感知的成就，既展示“硬实力”，也传递“软价值”。</p><p>工作涵盖选题策划、素材收集、采访沟通、修改编辑与组稿审核。</p>',
+   metrics:[{n:'80+',l:'期专题报道'},{n:'50+',l:'家省专公司对接'}],
+   articleNote:'部分精选稿件',
+   articles:[
+     {title:'争取黄金时间 赋能智慧决策：急救大模型展现生命救援新力量', summary:'救护车疾驰，医护人员通过移动设备与远端AI系统交互，获取诊断处置建议，为患者争取黄金救援时间。这是中国移动九天医疗急救大模型带来的现实变革。', cover:'assets/IzRZbgZtSoRHFAx33bucmUFPnXd.jpg', link:'https://mp.weixin.qq.com/s/mQPbUAmp-nMxL1sJHgQxDQ'},
+     {title:'这一通电话，正在创造历史！', summary:'“喂，能听到我说话吗？我现在身处上海浦东……”短短十几秒的卫星语音通话，标志着全球首个IoT NTN手机直连高轨卫星语音技术成功验证。', cover:'assets/RWqZb7MBvoQAJXxjXtXcIn84nAc.jpg', full:'assets/LJ94b2Ob8oh9yNxM5n0c4wSJnmd.jpg'},
+     {title:'农田治理，这里有妙招', summary:'“早预防、早发现、早诊断、早治疗”的黄金法则，在河南兰考县高标准农田里，成为农作物健康生长、增产增收的关键秘诀。', cover:'assets/KJ74brNj8ogvHmxJxDucJs1unwh.jpg', full:'assets/JfUGblM7roMAJ6x4sPvceoe2n7b.jpg'},
+     {title:'为“时代”织一张全球网', summary:'“项目成功，首要的是选对合作伙伴、建立牢固的信任关系。”宁德新能源总裁助理、CIO陈凌这样评价福建公司与宁德时代的5G专网战略合作。', cover:'assets/WB4Ib49i4o5aUUxC4KIclMGHnJb.jpg', full:'assets/JkqJb82NQoy1ooxYE8QczLIJnme.jpg'}
+   ]},
+  {id:'c-story', dir:'culture', group:'图文稿件 · 综述 / 研发 / 一线',
+   title:'一线人物故事', desc:'聚焦坚守各岗位、各条线的一线员工，以第三人称讲述他们在技术攻坚、服务升级、乡村振兴中的个人奋斗故事。',
+   tags:['一线故事','人物特写','深度稿'], cover:'assets/Cg2GbMeNAodsinx3ac2cC2oWnIh.jpg', year:'2023–2025', role:'选题 · 采访沟通 · 撰稿 · 编辑', client:'中国移动《移周刊》', tools:'撰稿 · 排版',
+   briefOnly:true,
+   story:'<p>中国移动《移周刊》一线人物故事稿，聚焦数字化转型浪潮中坚守各岗位、各条线的一线员工，以第三人称视角讲述他们在技术攻坚、服务升级、乡村振兴等战略任务中的个人奋斗故事，展现个体融入公司发展大局、与公司同频共振的鲜活样本。</p><p>工作涵盖选题策划、素材收集、采访沟通、修改编辑与组稿审核。</p>',
+   hideMetrics:true,
+   articleNote:'部分精选稿件',
+   articles:[
+     {title:'一次台风中的坚守', summary:'2024年9月，第13号台风“贝碧嘉”影响上海，奉贤区气象台预警由橙色升至红色。刚到奉贤任职一个多月的许燕萍迎来职业生涯的重大考验，在风雨中坚守通信保障一线。', cover:'assets/Fkinb8dKeopAYixP4Vlc5yHPn3g.jpg', full:'assets/L2fkbFpbSoYYvsxEiIucwNT7nNd.jpg'},
+     {title:'王伟的乡村振兴日记', summary:'清晨7点，安徽六安霍邱县花园镇安业村，驻村第一书记王伟带着队员入户走访。7年多来，他踏遍村里每个角落、走入每户农家，把乡村振兴的工作做进乡亲们的日常。', cover:'assets/XmSzbTyRroWD7qxKXP1ctpobnld.jpg', full:'assets/Pp1sbOEz2oZ3pRxLN2UcyV9JnQh.jpg'},
+     {title:'移动人的奋斗“实记”', summary:'在实体经济与数字经济深度融合的浪潮中，移动人在基站塔下检查设备、在客户现场为企业定制数字化转型方案，于平凡岗位上默默耕耘。', cover:'assets/HObWbOgOkoTjUEx1i8scWJWTnqg.jpg', full:'assets/RshYbWCFjoBTUKxslzjcBSfdn6e.jpg'}
+   ]},
+
+];
+
+/* ============================================================
+   渲染：技能 / 工具
+   ============================================================ */
+function renderSkills(){
+  const grid = document.getElementById('skillGrid');
+  grid.innerHTML = SKILLS.map((s,i)=>{
+    const filled = Math.round(s.pct/100*15);
+    let bars='';
+    for(let i=0;i<15;i++){
+      bars += `<span class="bar ${i<filled?'on':''}" style="--bd:${i*22}ms"></span>`;
+    }
+    return `<div class="skill-card reveal" style="--rd:${i*80}ms">
+      <div class="skill-ico">${ICONS[s.icon]}</div>
+      <div class="skill-info">
+        <div class="skill-name">${s.name}</div>
+        <div class="bars">${bars}</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+function renderTech(){
+  document.getElementById('techGrid').innerHTML = TECH.map(t=>{
+    const cls = t.invert ? ' invert-dark' : '';
+    return `<div class="tech-tile" title="${t.name}"><img class="${cls.trim()}" src="${t.src}" alt="${t.name}" loading="lazy"></div>`;
+  }).join('');
+}
+
+/* ============================================================
+   渲染：作品分组与卡片
+   ============================================================ */
+/* 统一设计封面：视频/案例等无成品海报的卡片，沿用全站浅蓝紫设计语言 */
+const COVER_DESIGN = {
+  'p-myai-poster': {tag:'产品海报', meta:'海报 · Banner · 长图',
+    img:'assets/CvuZbD8FioWE2pxhcFocFcytnvh.jpg',
+    pos:'center 26%', badge:'image'},
+  'p-banner': {tag:'Banner', meta:'中英双语 · 多场景',
+    img:'assets/PLEWb2rj8oJ1lZxfX2hcPBeinnb.jpg',
+    pos:'center 50%', badge:'image'},
+  'p-html-email': {tag:'HTML 邮件', meta:'10+ 套 · 3 个成品',
+    img:'assets/AdLnbdGz8oeLOSxqZI0cKyRfn2d.jpg',
+    pos:'center 28%', badge:'doc'},
+  'p-user-manual': {tag:'用户手册', meta:'0→1 · 15min 导览',
+    img:'assets/KJlZbe8JCo82YZx03DZcHPs4nCf.jpg',
+    pos:'center 28%', badge:'doc'},
+  'p-product-video': {tag:'AI 视频', meta:'10+ 条 · 3 支成片',
+    img:'assets/B0rSb5pNoooDWMxs2JQcLExAn2e.jpg',
+    pos:'30% 30%', badge:'play'},
+  'p-case-newsletter': {tag:'客户案例', meta:'撰稿 · 编排 · 本地化',
+    img:'assets/WFI2b1VsUooq9oxlwqnclYFqnIg.jpg',
+    pos:'center 42%', badge:'doc'},
+  'c-sim-long': {tag:'公众号运营', meta:'涨粉 16,000+',
+    img:'assets/PPAKb77f3oqczLxJ1TlckYVWnKg.png',
+    pos:'center 40%', badge:'image'},
+  'c-h5-training': {tag:'活动全案', meta:'8 城 · 12 篇 · 130%',
+    img:'assets/C3A0bm6rCoFvHTxNO3tcPsSWnCh.png',
+    pos:'center 40%', badge:'image'},
+  'c-bmbs-plan': {tag:'竞标方案', meta:'六大平台策略',
+    img:'assets/OERSbfH3PouJrsxNMUfcccBrnnc.png',
+    pos:'center 30%', badge:'doc'},
+  'c-poster-wall': {tag:'内宣海报', meta:'人物 · 品牌交错',
+    img:'assets/FByMbGwjaotxTtxOVr0chnaQnqh.jpg',
+    pos:'center 32%', badge:'image'},
+  'c-review': {tag:'主题综述', meta:'部分精选稿件',
+    img:'assets/L6MOb0u2YosevFxbATVcZjzZnec.jpg',
+    pos:'center 42%', badge:'doc'},
+  'c-tech-article': {tag:'技术研发', meta:'80+ 期 · 50+ 家',
+    img:'assets/ZDHqbmHM6oMoubx34WecDi1vndf.jpg',
+    pos:'center 40%', badge:'doc'},
+  'c-story': {tag:'一线故事', meta:'部分精选稿件',
+    img:'assets/Cg2GbMeNAodsinx3ac2cC2oWnIh.jpg',
+    pos:'center 26%', badge:'doc'},
+  'c-elevator-video': {tag:'品牌宣传', meta:'4 支代表作品',
+    img:'assets/GqBub2qqHoVgP1xemlAcGzphnKe.jpg',
+    pos:'center 50%', badge:'play'}
+};
+function designCoverHTML(p){
+  const c = COVER_DESIGN[p.id];
+  if(!c) return `<img src="${p.cover}" alt="${p.title}封面" loading="lazy">`;
+  const docSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>';
+  const imgSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>';
+  let badge = '';
+  if(c.badge==='play') badge = '<span class="dcv-badge play"></span>';
+  else if(c.badge==='doc') badge = `<span class="dcv-badge doc">${docSvg}</span>`;
+  else if(c.badge==='image') badge = `<span class="dcv-badge doc">${imgSvg}</span>`;
+  return `<div class="dcv">
+    <div class="dcv-tex"></div>
+    <div class="dcv-head">
+      <div class="dcv-row"><span class="dcv-tag">${c.tag}</span><span class="dcv-meta">${c.meta}</span></div>
+    </div>
+    <div class="dcv-media"><img src="${c.img}" alt="${p.title}封面" loading="lazy" style="object-position:${c.pos}">${badge}</div>
+  </div>`;
+}
+function cardHTML(p, idx){
+  return `<a class="pcard reveal" style="--rd:${Math.min(idx,7)*70}ms" href="#/project/${p.id}" data-id="${p.id}">
+    <div class="pcard-cover">${designCoverHTML(p)}</div>
+    <div class="pcard-body">
+      <h4>${p.title}</h4>
+      <p>${p.desc}</p>
+      <div class="pcard-foot">
+        ${p.tags.slice(0,1).map(t=>`<span class="chip">${t}</span>`).join('')}
+        <span class="pcard-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </div>
+    </div>
+  </a>`;
+}
+function renderWorks(){
+  ['product','culture'].forEach(dir=>{
+    const wrap = document.getElementById(dir==='product'?'productGroups':'cultureGroups');
+    const list = PROJECTS.filter(p=>p.dir===dir);
+    let html='', lastGroup=null, lastB=null, rowIdx=0;
+    list.forEach((p,i)=>{
+      if(dir==='product' && p.b!==lastB){
+        html += `<div class="dir-sub" data-b="${p.b}">${p.b==='B'?'B 端 · 产品营销':'C 端 · 用户传播'}</div>`;
+        lastB=p.b; lastGroup=null; rowIdx=0;
+      }
+      if(p.group!==lastGroup){
+        html += `<h3 class="group-title" data-b="${p.b||''}">${p.group}</h3>`;
+        html += `<div class="card-row" data-b="${p.b||''}">`;
+        lastGroup=p.group; rowIdx=0;
+      }
+      html += cardHTML(p,rowIdx++);
+      const next = list[i+1];
+      if(!next || next.group!==p.group){ html += `</div>`; }
+    });
+    wrap.innerHTML = html;
+  });
+}
+
+/* ============================================================
+   作品详情（hash 路由）
+   ============================================================ */
+let lastDir = 'product';
+function placeholderStory(){
+  return `
+    <h4>The brief · 项目背景</h4>
+    <p>【待补充】这是哪条业务线 / 哪次活动的物料，目标受众是谁，要解决什么问题（例如产品更新宣发、内部文化传播、活动转化等）。</p>
+    <h4>The approach · 我的动作</h4>
+    <p>【待补充】你的具体职责与做法：策划思路、文案 / 视觉 / 视频方案、使用的工具、协作方与推进过程；可放 1–3 张过程稿或截图。</p>
+    <h4>Outcome · 结果与数据</h4>
+    <p>【待补充】可公开的结果：曝光、阅读、互动、转化、交付套数、覆盖人数、客户 / 团队反馈等；没有量化数据时可写实际落地范围与反馈。</p>`;
+}
+function showDetail(id){
+  const p = PROJECTS.find(x=>x.id===id);
+  if(!p){ location.hash='#/'; return; }
+  lastDir = p.dir;
+  document.getElementById('homeView').hidden = true;
+  const dv = document.getElementById('detailView');
+  dv.hidden = false;
+  window.scrollTo(0,0);
+
+  document.getElementById('dTitle').textContent = p.title;
+  document.getElementById('dSub').textContent = p.desc;
+  document.getElementById('backBtn').href = '#/works/'+p.dir;
+  const live = document.getElementById('liveBtn');
+  if(p.live){ live.hidden=false; live.href=p.live; } else { live.hidden=true; }
+
+  document.getElementById('dMeta').innerHTML = [
+    ['ROLE · 角色', p.role],
+    ['TOOLS · 工具', p.tools]
+  ].map(([k,v])=>`<div class="meta-card"><div class="k">${k}</div><div class="v">${v}</div></div>`).join('');
+
+  const pn=document.getElementById('dPlaceholderNote');
+  if(pn) pn.style.display = (p.story || p.gallery || (p.articles&&p.articles.length)) ? 'none' : '';
+
+  const noticeEl=document.getElementById('dNotice');
+  if(p.notice){
+    noticeEl.hidden=false;
+    noticeEl.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>'+p.notice+'</span>';
+  } else { noticeEl.hidden=true; noticeEl.innerHTML=''; }
+
+  const storyBlock=document.getElementById('dStoryBlock');
+  if(p.hideStory){ storyBlock.hidden=true; }
+  else {
+    storyBlock.hidden=false;
+    let storyHTML = p.story || placeholderStory();
+    if(p.briefOnly && p.story){
+      storyHTML = p.story.split(/<h4[^>]*>\s*The approach/i)[0];
+    }
+    document.getElementById('dStory').innerHTML = storyHTML;
+  }
+
+  const metricsBlock=document.getElementById('dMetricsBlock');
+  if(p.hideMetrics){ metricsBlock.hidden=true; document.getElementById('dMetrics').innerHTML=''; }
+  else {
+    metricsBlock.hidden=false;
+    const __ml=p.metrics||[];const __mb=document.getElementById('dMetrics');__mb.className='detail-metrics'+(__ml.length===1?' is-solo':(__ml.length===2?' is-duo':''));__mb.innerHTML=__ml.map(m=>{
+      const ph = m.n==='待补充';
+      return `<div class="dm"><div class="n ${ph?'placeholder':''}">${m.n}</div><div class="l">${m.l}</div></div>`;
+    }).join('');
+  }
+
+  const vBlock=document.getElementById('dVideoBlock');
+  const vBox=document.getElementById('dVideos');
+  if(p.videos && p.videos.length){
+    vBlock.hidden=false;
+    vBox.className='case-gallery video-list';
+    vBox.innerHTML = p.videos.map(v=>{
+      const __cap = v.summary
+        ? `<figcaption class="v-cap"><h5 class="v-title">${v.title||''}</h5><p class="v-summary">${v.summary}</p></figcaption>`
+        : (v.cap?`<figcaption>${v.cap}</figcaption>`:'');
+      return `<figure class="video-figure${v.summary?' has-detail':''}"><video controls preload="metadata" playsinline${v.poster?` poster="${v.poster}"`:''} src="${v.src}"></video>${__cap}</figure>`;
+    }).join('');
+  } else {
+    vBlock.hidden=true; vBox.innerHTML='';
+  }
+
+  const artBlock=document.getElementById('dArticleBlock');
+  const artBox=document.getElementById('dArticles');
+  if(Array.isArray(p.articles) && p.articles.length){
+    artBlock.hidden=false;
+    const __aNote = p.articleNote ? `<div class="g-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>${p.articleNote}</span></div>` : '';
+    artBox.className='article-list';
+    artBox.innerHTML = __aNote + p.articles.map(a=>{
+      const __cta = a.link ? '阅读原文' : '查看完整稿件';
+      const __ico = a.link
+        ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>'
+        : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>';
+      const __inner = `<div class="art-cover"><img src="${a.cover}" alt="${a.title}" loading="lazy"></div><div class="art-body"><h5 class="art-title">${a.title}</h5><p class="art-summary">${a.summary}</p><span class="art-cta">${__cta}${__ico}</span></div>`;
+      return a.link
+        ? `<a class="art-card" href="${a.link}" target="_blank" rel="noopener noreferrer">${__inner}</a>`
+        : `<div class="art-card" data-full="${a.full}" role="button" tabindex="0" aria-label="${a.title}，点击查看完整稿件">${__inner}</div>`;
+    }).join('');
+  } else {
+    artBlock.hidden=true; artBox.innerHTML='';
+  }
+
+  const gal=document.getElementById('dGallery');
+  const galBlock=document.getElementById('dGalleryBlock');
+  const __hasArt=Array.isArray(p.articles)&&p.articles.length;
+  const __hasRealGal=Array.isArray(p.gallery)&&p.gallery.length;
+  if(__hasArt || (Array.isArray(p.videos)&&p.videos.length&&!__hasRealGal)){
+    galBlock.hidden=true; gal.innerHTML='';
+  } else if(Array.isArray(p.gallery)){
+    if(p.gallery.length){
+      galBlock.hidden=false;
+      gal.className='case-gallery';
+      const blocks=[]; let cur=null;
+      p.gallery.forEach(g=>{
+        if(g.group!==undefined){ cur={title:g.group, layout:g.layout||'stack', cls:g.cls||'', imgCls:g.imgCls||'', note:g.note||'', items:[]}; blocks.push(cur); }
+        else { if(!cur){cur={title:'',layout:'stack',cls:'',imgCls:'',note:'',items:[]};blocks.push(cur);} cur.items.push(g); }
+      });
+      const __topNote = p.galleryNote ? `<div class="g-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>${p.galleryNote}</span></div>` : '';
+      gal.innerHTML = __topNote + blocks.map(b=>{
+        const noteHTML = b.note ? `<div class="g-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>${b.note}</span></div>` : '';
+        const head = (b.title ? `<div class="g-group">${b.title}</div>` : '') + noteHTML;
+        const figs = b.items.map((g,i)=>{
+          const alt = g.alt || (p.title+'图'+(i+1));
+          const link = g.link ? `<a class="g-link" href="${String(g.link).replace(/&/g,'&amp;')}" target="_blank" rel="noopener noreferrer">查看原文<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>` : '';
+          const cap = g.cap ? `<figcaption><span class="g-cap">${g.cap}</span>${link}</figcaption>` : (link?`<figcaption>${link}</figcaption>`:'');
+          const imgCls = [g.tall?'g-tall':'', g.cls||'', b.imgCls||''].filter(Boolean).join(' ');
+          const figCls = g.tall ? 'tall-fig' : '';
+          const full = g.full || g.src;
+          const pos = g.pos ? ` style="object-position:${g.pos}"` : '';
+          return `<figure${figCls?` class="${figCls}"`:''}><img${imgCls?` class="${imgCls}"`:''} src="${g.src}" alt="${alt}" loading="lazy"${pos} data-full="${full}"${g.ar?` data-ar="${g.ar}"`:''}>${cap}</figure>`;
+        }).join('');
+        const boxCls = b.cls || (b.layout==='grid'?'g-grid':'g-stack');
+        return `${head}<div class="${boxCls}">${figs}</div>`;
+      }).join('');
+    } else {
+      galBlock.hidden=true;
+      gal.innerHTML='';
+    }
+  } else {
+    galBlock.hidden=false;
+    gal.className='gallery';
+    const ci = COVERS.indexOf(p.cover);
+    const g = [p.cover, COVERS[(ci+1)%4], COVERS[(ci+2)%4]];
+    gal.innerHTML =
+      `<div class="g-cell g-main"><img src="${g[0]}" alt="画廊图 1（占位）"></div>
+       <div class="g-cell g-item"><img src="${g[1]}" alt="画廊图 2（占位）"></div>
+       <div class="g-cell g-item"><img src="${g[2]}" alt="画廊图 3（占位）"></div>`;
+  }
+
+  const sameDir = PROJECTS.filter(x=>x.dir===p.dir);
+  const idx = sameDir.findIndex(x=>x.id===p.id);
+  const next = sameDir[(idx+1)%sameDir.length];
+  document.getElementById('dNext').href = '#/project/'+next.id;
+  document.getElementById('dNext').innerHTML =
+    `<img src="${next.cover}" alt="">
+     <span class="nt"><h5>${next.title}</h5><p>${next.desc}</p></span>
+     <span class="nc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>`;
+
+  requestAnimationFrame(()=>{ buildRulers(); observeReveals(dv); enhanceMasonry(gal); });
+}
+
+/* 混合瀑布流：按图片比例把 figure 均衡分到 N 列（桌面 3 / 移动 2），加载后校正、缩放重排 */
+function enhanceMasonry(root){
+  if(!root || !root.querySelectorAll) return;
+  root.querySelectorAll('.g-mix').forEach(layoutMasonry);
+}
+function layoutMasonry(box){
+  if(!box) return;
+  const figs=Array.prototype.slice.call(box.querySelectorAll('figure'));
+  if(!figs.length) return;
+  const w=box.clientWidth;
+  if(!w) return;
+  const vw=window.innerWidth||document.documentElement.clientWidth||w;
+  const narrow=vw<=640, cols=narrow?2:3, gap=narrow?8:10;
+  const colW=(w-gap*(cols-1))/cols;
+  const hOf=function(f){
+    const img=f.querySelector('img');
+    if(img && img.complete && img.naturalWidth>0) return colW*img.naturalHeight/img.naturalWidth;
+    const ar=parseFloat(f.getAttribute('data-ar')||(img&&img.getAttribute('data-ar'))||'0');
+    if(ar>0) return colW/ar;
+    return colW*1.5;
+  };
+  figs.forEach(function(f){ box.appendChild(f); });
+  Array.prototype.slice.call(box.querySelectorAll(':scope > .mcol')).forEach(function(c){ c.remove(); });
+  box.classList.add('masonry');
+  const colsEl=[], heights=new Array(cols).fill(0);
+  for(let i=0;i<cols;i++){ const c=document.createElement('div'); c.className='mcol'; box.appendChild(c); colsEl.push(c); }
+  /* LPT：先按估算高度降序，把最高的图依次放进当前最矮列（两张超长图自然分到不同列），再按原顺序入列 */
+  const hs=figs.map(hOf);
+  const colOf=new Array(figs.length).fill(0);
+  const order=figs.map(function(_,i){return i;}).sort(function(a,b){return hs[b]-hs[a];});
+  order.forEach(function(i){
+    let k=0;
+    for(let j=1;j<cols;j++){ if(heights[j]<heights[k]) k=j; }
+    colOf[i]=k;
+    heights[k]+=hs[i]+gap;
+  });
+  figs.forEach(function(f,i){
+    colsEl[colOf[i]].appendChild(f);
+    const img=f.querySelector('img');
+    if(img && !img.dataset.mb){
+      img.dataset.mb='1';
+      const rel=function(){ if(box.isConnected) layoutMasonry(box); };
+      img.addEventListener('load',rel);
+      img.addEventListener('error',rel);
+    }
+  });
+}
+let __mzTimer=null;
+window.addEventListener('resize',function(){ clearTimeout(__mzTimer); __mzTimer=setTimeout(function(){ document.querySelectorAll('.g-mix.masonry').forEach(layoutMasonry); },180); });
+
+
+/* 画廊图片点击放大（事件委托，一次性） */
+let __lb=null;
+document.addEventListener('click',function(e){
+  const t=e.target.closest && e.target.closest('[data-full]');
+  if(!t) return;
+  if(!__lb){
+    __lb=document.createElement('div');
+    __lb.className='lightbox'; __lb.hidden=true;
+    __lb.innerHTML='<button class="lb-close" aria-label="关闭">×</button><img alt="放大查看">';
+    document.body.appendChild(__lb);
+    __lb.addEventListener('click',function(ev){
+      if(ev.target===__lb || ev.target.classList.contains('lb-close')){
+        __lb.hidden=true; __lb.classList.remove('lb-tall'); __lb.querySelector('img').src='';
+      }
+    });
+    document.addEventListener('keydown',function(ev){
+      if(ev.key==='Escape' && !__lb.hidden){ __lb.hidden=true; __lb.classList.remove('lb-tall'); __lb.querySelector('img').src=''; }
+    });
+  }
+  const __img=__lb.querySelector('img');
+  __img.onload=function(){ __lb.classList.toggle('lb-tall', __img.naturalHeight/__img.naturalWidth>2.2); };
+  __img.src=t.dataset.full;
+  __lb.hidden=false;
+});
+/* 文章长图卡片键盘可达：Enter / 空格打开灯箱 */
+document.addEventListener('keydown',function(e){
+  if(e.key!=='Enter' && e.key!==' ') return;
+  const t=e.target.closest && e.target.closest('.art-card[data-full]');
+  if(!t) return;
+  e.preventDefault();
+  t.click();
+});
+/* 图片偶发限流(429)/网络抖动自动重试：捕获阶段，覆盖动态渲染的封面、列表图与灯箱长图 */
+document.addEventListener('error',function(e){
+  const img=e.target;
+  if(!img || img.tagName!=='IMG' || img.dataset.retryDone==='1') return;
+  const n=parseInt(img.dataset.retry||'0',10);
+  if(n>=3){ img.dataset.retryDone='1'; return; }
+  const base=img.dataset.baseSrc || img.getAttribute('src') || '';
+  if(base.indexOf('http')!==0) return;
+  img.dataset.baseSrc=base;
+  img.dataset.retry=String(n+1);
+  setTimeout(function(){
+    const sep=base.indexOf('?')>-1?'&':'?';
+    img.src=base+sep+'_r='+(n+1);
+  },1200*(n+1));
+},true);
+
+function showHome(){
+  document.getElementById('detailView').hidden = true;
+  document.getElementById('homeView').hidden = false;
+}
+
+/* ============================================================
+   方向 tab / B-C 筛选
+   ============================================================ */
+function setDir(dir){
+  document.querySelectorAll('.wt-tab').forEach(t=>{
+    const on = t.dataset.dir===dir;
+    t.classList.toggle('active',on);
+    t.setAttribute('aria-selected',on?'true':'false');
+  });
+  document.querySelectorAll('.works-panel').forEach(p=>{ p.hidden = p.dataset.panel!==dir; });
+  requestAnimationFrame(()=>observeReveals());
+}
+document.querySelectorAll('.wt-tab').forEach(t=>{
+  t.addEventListener('click',()=>{
+    setDir(t.dataset.dir);
+    if(location.hash !== '#/works/'+t.dataset.dir) location.hash = '#/works/'+t.dataset.dir;
+    beep(620,.05,'triangle',.04);
+  });
+});
+document.querySelectorAll('.fchip').forEach(c=>{
+  c.addEventListener('click',()=>{
+    document.querySelectorAll('.fchip').forEach(x=>x.classList.remove('active'));
+    c.classList.add('active');
+    const b = c.dataset.b;
+    document.querySelectorAll('.works-panel[data-panel="product"] .dir-sub').forEach(s=>{
+      s.style.display = (b==='all'||s.dataset.b===b)?'':'none';
+    });
+    document.querySelectorAll('.works-panel[data-panel="product"] .group-title, .works-panel[data-panel="product"] .card-row').forEach(el=>{
+      el.style.display = (b==='all'||el.dataset.b===b)?'':'none';
+    });
+    beep(560,.05,'triangle',.04);
+  });
+});
+
+/* ============================================================
+   路由
+   ============================================================ */
+function route(){
+  const h = location.hash || '';
+  const m = h.match(/^#\/project\/([\w-]+)/);
+  if(m){
+    const OLD_ID = {'c-person-poster':'c-poster-wall','c-brand-poster':'c-poster-wall'};
+    if(OLD_ID[m[1]]){ location.hash = '#/project/'+OLD_ID[m[1]]; return; }
+    showDetail(m[1]); return;
+  }
+  showHome();
+  const wm = h.match(/^#\/works\/(product|culture)/);
+  if(wm){
+    setDir(wm[1]);
+    setTimeout(()=>document.getElementById('works').scrollIntoView({behavior:'smooth',block:'start'}),80);
+  }else if(h==='#/' || h===''){
+    window.scrollTo(0,0);
+  }
+  setTimeout(buildRulers,120);
+}
+window.addEventListener('hashchange',route);
+
+/* ============================================================
+   尺子
+   ============================================================ */
+function buildRulers(){
+  const H = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+  ['trackL','trackR'].forEach(id=>{
+    const track = document.getElementById(id);
+    if(!track) return;
+    let html='';
+    for(let y=0;y<=H;y+=10){
+      const major = y%100===0, mid = y%50===0;
+      const cls = major ? 'major' : (mid ? 'mid' : '');
+      html += `<div class="tick-wrap" style="top:${y}px"><div class="tick ${cls}"></div>${major?`<span class="rnum">${y}</span>`:''}</div>`;
+    }
+    track.innerHTML = html;
+    track.style.height = H+'px';
+  });
+  updateRulerScroll();
+}
+function updateRulerScroll(){
+  const y = window.scrollY || document.documentElement.scrollTop;
+  const tL=document.getElementById('trackL'), tR=document.getElementById('trackR');
+  if(tL) tL.style.transform = `translateY(${-y}px)`;
+  if(tR) tR.style.transform = `translateY(${-y}px)`;
+}
+window.addEventListener('scroll',()=>requestAnimationFrame(updateRulerScroll),{passive:true});
+window.addEventListener('resize',()=>{ clearTimeout(window.__rz); window.__rz=setTimeout(buildRulers,150); });
+
+/* ============================================================
+   滚动显现 / 技能条 / 数字滚动
+   ============================================================ */
+let io;
+function observeReveals(root){
+  if(!io){
+    io = new IntersectionObserver(es=>{
+      es.forEach(e=>{ if(e.isIntersecting){
+        e.target.classList.add('in');
+        const rd = e.target.style.getPropertyValue('--rd');
+        if(rd){ const ms=parseInt(rd)||0; setTimeout(()=>e.target.style.removeProperty('--rd'), ms+750); }
+        io.unobserve(e.target);
+      } });
+    },{threshold:.08, rootMargin:'0px 0px -4% 0px'});
+  }
+  (root||document).querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));
+}
+function animateCount(el){
+  const target = +el.dataset.count, suffix = el.dataset.suffix||'';
+  const dur = 1300, t0 = performance.now();
+  function tick(t){
+    const k = Math.min(1,(t-t0)/dur);
+    const e = 1-Math.pow(1-k,3);
+    const v = Math.round(target*e);
+    let txt;
+    if(target>=10000){ txt = (v/10000).toFixed(1).replace(/\.0$/,'')+'万'; }
+    else { txt = v.toLocaleString('en-US'); }
+    el.textContent = txt+suffix;
+    if(k<1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+function initCounters(){
+  const mo = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ animateCount(e.target); mo.unobserve(e.target); } });
+  },{threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(el=>mo.observe(el));
+}
+function initSkillBars(){
+  const grid = document.getElementById('skillGrid');
+  const mo = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ grid.classList.add('animate'); mo.disconnect(); } });
+  },{threshold:.3});
+  mo.observe(grid);
+}
+
+/* ============================================================
+   音效（WebAudio 合成，无外部音频）
+   ============================================================ */
+let actx=null, soundOn = localStorage.getItem('mv-sound')!=='off';
+function beep(freq=600,dur=.06,type='triangle',vol=.045){
+  if(!soundOn) return;
+  try{
+    actx = actx || new (window.AudioContext||window.webkitAudioContext)();
+    if(actx.state==='suspended') actx.resume();
+    const o=actx.createOscillator(), g=actx.createGain();
+    o.type=type; o.frequency.value=freq;
+    g.gain.setValueAtTime(vol,actx.currentTime);
+    g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+dur);
+    o.connect(g); g.connect(actx.destination);
+    o.start(); o.stop(actx.currentTime+dur);
+  }catch(e){}
+}
+document.addEventListener('click',e=>{
+  if(e.target.closest('a,button,.exp-head,.pcard,.wt-tab,.fchip,.topic-pill')){
+    beep(540+Math.random()*90,.05,'triangle',.035);
+  }
+},true);
+
+/* 滚动音效：复刻 MonoCV 标尺"哒哒"声——每 50px 跨一个刻度桶、35ms 节流，
+   2600Hz 带通噪声 12ms；划得越快跨桶越多、响得越密，受右下角声音开关控制 */
+let lastTickBucket = Math.floor((window.scrollY||0)/50), lastTickAt = 0, tickNoiseBuf = null;
+function playScrollTick(){
+  if(!soundOn) return;
+  try{
+    actx = actx || new (window.AudioContext||window.webkitAudioContext)();
+    if(actx.state==='suspended') actx.resume();
+    const t=actx.currentTime;
+    if(!tickNoiseBuf){
+      const len=Math.max(1,Math.floor(actx.sampleRate*0.03));
+      tickNoiseBuf=actx.createBuffer(1,len,actx.sampleRate);
+      const d=tickNoiseBuf.getChannelData(0);
+      for(let i=0;i<len;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/len,4);
+    }
+    const src=actx.createBufferSource(); src.buffer=tickNoiseBuf;
+    const bp=actx.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value=2600; bp.Q.value=1.2;
+    const g=actx.createGain();
+    const peak=0.5*0.05;
+    g.gain.setValueAtTime(peak,t);
+    g.gain.exponentialRampToValueAtTime(1e-4,t+0.012);
+    src.connect(bp); bp.connect(g); g.connect(actx.destination);
+    src.start(t); src.stop(t+0.02);
+  }catch(e){}
+}
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY||document.documentElement.scrollTop;
+  const bucket=Math.floor(y/50);
+  if(bucket===lastTickBucket) return;
+  lastTickBucket=bucket;
+  const now=performance.now();
+  if(now-lastTickAt<35) return;
+  lastTickAt=now;
+  playScrollTick();
+},{passive:true});
+
+/* ============================================================
+   主题 / 声音按钮（桌面胶囊 + 移动名片内双入口）
+   ============================================================ */
+function syncSoundIcons(){
+  document.querySelectorAll('[data-action="sound"]').forEach(btn=>{
+    btn.querySelector('.ic-sound-on').hidden = !soundOn;
+    btn.querySelector('.ic-sound-off').hidden = soundOn;
+  });
+}
+function syncThemeIcons(){
+  const dark = document.documentElement.dataset.theme==='dark';
+  document.querySelectorAll('[data-action="theme"]').forEach(btn=>{
+    btn.querySelector('.ic-moon').hidden = dark;
+    btn.querySelector('.ic-sun').hidden = !dark;
+  });
+}
+document.querySelectorAll('[data-action="sound"]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    soundOn=!soundOn;
+    localStorage.setItem('mv-sound',soundOn?'on':'off');
+    syncSoundIcons();
+    if(soundOn) beep(700,.08,'sine',.05);
+  });
+});
+document.querySelectorAll('[data-action="theme"]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const next = document.documentElement.dataset.theme==='dark'?'light':'dark';
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem('mv-theme',next);
+    syncThemeIcons();
+    setTimeout(buildRulers,350);
+    beep(next==='dark'?420:640,.07,'sine',.04);
+  });
+});
+(function initTheme(){
+  const saved = localStorage.getItem('mv-theme');
+  if(saved==='dark'||saved==='light') document.documentElement.dataset.theme=saved;
+  syncThemeIcons(); syncSoundIcons();
+})();
+
+/* ============================================================
+   经历 / 教育 展开
+   ============================================================ */
+document.addEventListener('click',e=>{
+  const head = e.target.closest('.exp-head');
+  if(head){ head.parentElement.classList.toggle('open'); }
+});
+
+/* ============================================================
+   微信弹层
+   ============================================================ */
+const pop=document.getElementById('wechatPop');
+function togglePop(btn){
+  const r=btn.getBoundingClientRect();
+  const show=!pop.classList.contains('show');
+  pop.classList.toggle('show',show);
+  if(show){
+    pop.style.left=Math.min(r.left, window.innerWidth-240)+'px';
+    pop.style.top=(r.top-70)+'px';
+  }
+}
+document.getElementById('wechatBtn').addEventListener('click',e=>{e.stopPropagation();togglePop(e.currentTarget);});
+document.getElementById('wechatBtn2').addEventListener('click',e=>{e.stopPropagation();togglePop(e.currentTarget);});
+document.addEventListener('click',e=>{ if(!e.target.closest('#wechatPop')) pop.classList.remove('show'); });
+const wxCopy=document.getElementById('wxCopy');
+wxCopy.addEventListener('click',e=>{
+  e.stopPropagation();
+  const txt='19520165695';
+  const ok=()=>{ wxCopy.textContent='已复制 ✓'; setTimeout(()=>{wxCopy.textContent='微信号 19520165695 · 点击复制';},1600); };
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(ok).catch(fallback); }
+  else fallback();
+  function fallback(){ const ta=document.createElement('textarea'); ta.value=txt; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); ok(); }catch(err){} ta.remove(); }
+});
+
+/* ============================================================
+   启动
+   ============================================================ */
+renderSkills();
+renderTech();
+renderWorks();
+observeReveals();
+initCounters();
+initSkillBars();
+route();
+window.addEventListener('load',()=>{ buildRulers(); setTimeout(buildRulers,400); });
+</script>
+</body>
+</html>
