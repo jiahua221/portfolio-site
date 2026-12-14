@@ -622,13 +622,13 @@ img{display:block;max-width:100%}
             <span class="dir-kicker">PRODUCT</span>
             <span class="dir-t">B 端产品内容运营</span>
             <span class="dir-d">海报 / Banner、HTML 邮件、用户手册、产品视频、客户案例</span>
-            <span class="dir-foot"><span class="dir-num" id="dirNumProduct">9</span><span class="dir-unit">个项目</span><span class="dir-go" id="dirGoProduct">查看 9 个项目 →</span></span>
+            <span class="dir-foot"><span class="dir-num" id="dirNumProduct">9</span><span class="dir-unit">件作品</span><span class="dir-go" id="dirGoProduct">查看 9 件作品 →</span></span>
           </button>
           <button class="dir-card" data-dir="culture" aria-label="查看组织文化与品牌内宣作品">
             <span class="dir-kicker">CULTURE</span>
             <span class="dir-t">组织文化 · 品牌内宣</span>
             <span class="dir-d">内宣海报、品牌宣传片、公众号推文、人物与综述稿件</span>
-            <span class="dir-foot"><span class="dir-num" id="dirNumCulture">5</span><span class="dir-unit">个项目</span><span class="dir-go" id="dirGoCulture">查看 5 个项目 →</span></span>
+            <span class="dir-foot"><span class="dir-num" id="dirNumCulture">5</span><span class="dir-unit">件作品</span><span class="dir-go" id="dirGoCulture">查看 5 件作品 →</span></span>
           </button>
         </div>
       </section>
@@ -1918,7 +1918,7 @@ function renderDirections(){
   const cc = PROJECTS.filter(p=>p.dir==='culture').length;
   const set=(id,txt)=>{ const e=document.getElementById(id); if(e) e.textContent=txt; };
   set('dirNumProduct',pc); set('dirNumCulture',cc);
-  set('dirGoProduct',`查看 ${pc} 个项目 →`); set('dirGoCulture',`查看 ${cc} 个项目 →`);
+  set('dirGoProduct',`查看 ${pc} 件作品 →`); set('dirGoCulture',`查看 ${cc} 件作品 →`);
 }
 document.querySelectorAll('.dir-card').forEach(c=>{
   c.addEventListener('click',()=>{
