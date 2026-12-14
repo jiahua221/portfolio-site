@@ -198,6 +198,21 @@ img{display:block;max-width:100%}
 .wt-tab{border:0;background:transparent;padding:8px 16px;border-radius:9px;font-size:13px;font-weight:500;color:var(--ink3);cursor:pointer;transition:all .25s;white-space:nowrap}
 .wt-tab.active{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .filter-row{display:flex;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+
+/* ---------- 两条主线概览 ---------- */
+.dirs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:4px}
+.dir-card{display:flex;flex-direction:column;gap:5px;text-align:left;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;cursor:pointer;font-family:inherit;color:inherit;transition:box-shadow .28s,transform .28s,border-color .28s}
+.dir-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:rgba(37,99,235,.35)}
+.dir-card:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.dir-kicker{font-size:10.5px;letter-spacing:.6px;color:var(--ink3);font-weight:500}
+.dir-t{font-size:14.5px;font-weight:600;line-height:1.35;color:var(--ink)}
+.dir-d{font-size:12px;line-height:1.65;color:var(--ink2)}
+.dir-foot{display:flex;align-items:baseline;gap:6px;margin-top:8px}
+.dir-num{font-size:22px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.dir-unit{font-size:11px;color:var(--ink3)}
+.dir-go{margin-left:auto;font-size:12px;color:var(--blue);font-weight:500}
+@media (max-width:640px){.dirs{grid-template-columns:1fr;gap:10px}.dir-num{font-size:20px}}
+
 .fchip{border:1px solid var(--line);background:var(--card);color:var(--ink2);font-size:12px;font-weight:400;
   padding:6px 12px;border-radius:999px;cursor:pointer;transition:all .2s}
 .fchip:hover{border-color:var(--blue);color:var(--blue)}
@@ -595,6 +610,26 @@ img{display:block;max-width:100%}
           <p>先后深耕<strong>通信、汽车金融、AI 产品</strong>等领域，内容覆盖 <strong>B 端产品营销、企业品牌内宣、C 端新媒体</strong>三类场景，擅长围绕业务需求搭建内容体系。</p>
           <p><strong>专题策划、原创撰稿、多语言本地化、用户手册从 0 到 1 搭建</strong>均可独立落地，能产出图文、海报、短视频、H5、HTML 等多形态物料。熟悉内容审核、合规风控与标准化流程，可跨产品线、跨团队对齐需求，推进宣传页面、内容资产库与标杆案例沉淀。</p>
           <p>熟练使用 Figma、Canva、剪映、SharePoint，善用 AI 辅助文案校对、创意构思、海报草稿与视频粗剪，以用户视角输出内容，保障交付质量与落地时效。</p>
+        </div>
+      </section>
+
+
+      <!-- 两条主线（首屏入口） -->
+      <section class="sec reveal" id="directions">
+        <span class="sec-label">TWO TRACKS</span>
+        <div class="dirs">
+          <button class="dir-card" data-dir="product" aria-label="查看产品内容运营作品">
+            <span class="dir-kicker">PRODUCT</span>
+            <span class="dir-t">B 端产品内容运营</span>
+            <span class="dir-d">海报 / Banner、HTML 邮件、用户手册、产品视频、客户案例</span>
+            <span class="dir-foot"><span class="dir-num" id="dirNumProduct">9</span><span class="dir-unit">个项目</span><span class="dir-go" id="dirGoProduct">查看 9 个项目 →</span></span>
+          </button>
+          <button class="dir-card" data-dir="culture" aria-label="查看组织文化与品牌内宣作品">
+            <span class="dir-kicker">CULTURE</span>
+            <span class="dir-t">组织文化 · 品牌内宣</span>
+            <span class="dir-d">内宣海报、品牌宣传片、公众号推文、人物与综述稿件</span>
+            <span class="dir-foot"><span class="dir-num" id="dirNumCulture">5</span><span class="dir-unit">个项目</span><span class="dir-go" id="dirGoCulture">查看 5 个项目 →</span></span>
+          </button>
         </div>
       </section>
 
@@ -1875,6 +1910,40 @@ renderWorks();
 observeReveals();
 initCounters();
 initSkillBars();
+/* ============================================================
+   两条主线概览
+   ============================================================ */
+function renderDirections(){
+  const pc = PROJECTS.filter(p=>p.dir==='product').length;
+  const cc = PROJECTS.filter(p=>p.dir==='culture').length;
+  const set=(id,txt)=>{ const e=document.getElementById(id); if(e) e.textContent=txt; };
+  set('dirNumProduct',pc); set('dirNumCulture',cc);
+  set('dirGoProduct',`查看 ${pc} 个项目 →`); set('dirGoCulture',`查看 ${cc} 个项目 →`);
+}
+document.querySelectorAll('.dir-card').forEach(c=>{
+  c.addEventListener('click',()=>{
+    const d=c.dataset.dir;
+    setDir(d);
+    if(location.hash !== '#/works/'+d) location.hash = '#/works/'+d;
+    beep(620,.05,'triangle',.04);
+  });
+});
+renderDirections();
+
+/* 按岗位入口：?v=culture / ?v=product */
+(function(){
+  const v=new URLSearchParams(location.search).get('v');
+  if((v==='culture'||v==='product') && !/^#\/project\//.test(location.hash)){
+    setDir(v);
+    if(v==='culture'){
+      const dirs=document.querySelector('.dirs');
+      const cc=document.querySelector('.dir-card[data-dir="culture"]');
+      if(dirs&&cc) dirs.prepend(cc);
+    }
+    if(location.hash !== '#/works/'+v) location.hash = '#/works/'+v;
+  }
+})();
+
 route();
 window.addEventListener('load',()=>{ buildRulers(); setTimeout(buildRulers,400); });
 </script>
