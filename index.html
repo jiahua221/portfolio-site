@@ -211,6 +211,7 @@ img{display:block;max-width:100%}
 .dir-num{font-size:22px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
 .dir-unit{font-size:11px;color:var(--ink3)}
 .dir-go{margin-left:auto;font-size:12px;color:var(--blue);font-weight:500}
+.dir-scale{font-size:10.5px;color:var(--ink3);letter-spacing:.2px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:640px){.dirs{grid-template-columns:1fr;gap:10px}.dir-num{font-size:20px}}
 
 .fchip{border:1px solid var(--line);background:var(--card);color:var(--ink2);font-size:12px;font-weight:400;
@@ -622,13 +623,15 @@ img{display:block;max-width:100%}
             <span class="dir-kicker">PRODUCT</span>
             <span class="dir-t">B 端产品内容运营</span>
             <span class="dir-d">海报 / Banner、HTML 邮件、用户手册、产品视频、客户案例</span>
-            <span class="dir-foot"><span class="dir-num" id="dirNumProduct">9</span><span class="dir-unit">件作品</span><span class="dir-go" id="dirGoProduct">查看 9 件作品 →</span></span>
+            <span class="dir-scale" id="dirScaleProduct">70 张物料 · 3 支视频</span>
+            <span class="dir-foot"><span class="dir-num" id="dirNumProduct">9</span><span class="dir-unit">个案例</span><span class="dir-go" id="dirGoProduct">查看 9 件作品 →</span></span>
           </button>
           <button class="dir-card" data-dir="culture" aria-label="查看组织文化与品牌内宣作品">
             <span class="dir-kicker">CULTURE</span>
             <span class="dir-t">组织文化 · 品牌内宣</span>
             <span class="dir-d">内宣海报、品牌宣传片、公众号推文、人物与综述稿件</span>
-            <span class="dir-foot"><span class="dir-num" id="dirNumCulture">5</span><span class="dir-unit">件作品</span><span class="dir-go" id="dirGoCulture">查看 5 件作品 →</span></span>
+            <span class="dir-scale" id="dirScaleCulture">37 张物料 · 11 篇稿件 · 4 支视频</span>
+            <span class="dir-foot"><span class="dir-num" id="dirNumCulture">5</span><span class="dir-unit">个案例</span><span class="dir-go" id="dirGoCulture">查看 5 件作品 →</span></span>
           </button>
         </div>
       </section>
@@ -1914,11 +1917,21 @@ initSkillBars();
    两条主线概览
    ============================================================ */
 function renderDirections(){
-  const pc = PROJECTS.filter(p=>p.dir==='product').length;
-  const cc = PROJECTS.filter(p=>p.dir==='culture').length;
+  const agg=dir=>{
+    const sel=PROJECTS.filter(p=>p.dir===dir);
+    return {
+      c: sel.length,
+      g: sel.reduce((n,p)=>n+((p.gallery&&p.gallery.length)||0),0),
+      v: sel.reduce((n,p)=>n+((p.videos&&p.videos.length)||0),0),
+      a: sel.reduce((n,p)=>n+((p.articles&&p.articles.length)||0),0)
+    };
+  };
+  const P=agg('product'), C=agg('culture');
   const set=(id,txt)=>{ const e=document.getElementById(id); if(e) e.textContent=txt; };
-  set('dirNumProduct',pc); set('dirNumCulture',cc);
-  set('dirGoProduct',`查看 ${pc} 件作品 →`); set('dirGoCulture',`查看 ${cc} 件作品 →`);
+  set('dirNumProduct',P.c); set('dirNumCulture',C.c);
+  set('dirScaleProduct',`${P.g} 张物料 · ${P.v} 支视频`);
+  set('dirScaleCulture',`${C.g} 张物料 · ${C.a} 篇稿件 · ${C.v} 支视频`);
+  set('dirGoProduct',`查看 ${P.c} 个案例 →`); set('dirGoCulture',`查看 ${C.c} 个案例 →`);
 }
 document.querySelectorAll('.dir-card').forEach(c=>{
   c.addEventListener('click',()=>{
